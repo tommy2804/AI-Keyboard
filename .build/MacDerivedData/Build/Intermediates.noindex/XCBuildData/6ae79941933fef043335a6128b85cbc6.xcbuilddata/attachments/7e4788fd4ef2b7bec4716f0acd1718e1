@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardCore-primary.dia",
+    "emit-module-dependencies" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardCore-primary-emit-module.dia",
+    "pch" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardCore-primary.swiftdeps"
+  },
+  "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/SystemwideAIKeyboard/KeyboardCore/KeyboardSessionCoordinator.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/01-projects/systemwide-ai-keyboard/.build/MacDerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug/KeyboardCore.build/Objects-normal/arm64/KeyboardSessionCoordinator~partial.swiftmodule"
+  }
+}
