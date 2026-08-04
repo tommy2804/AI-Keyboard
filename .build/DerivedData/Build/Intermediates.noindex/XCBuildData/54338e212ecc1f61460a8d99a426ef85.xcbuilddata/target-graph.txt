@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'KeyboardCoreTests' in project 'SystemwideAIKeyboard'
+➜ Explicit dependency on target 'KeyboardCore' in project 'SystemwideAIKeyboard'
+Target 'KeyboardCore' in project 'SystemwideAIKeyboard' (no dependencies)

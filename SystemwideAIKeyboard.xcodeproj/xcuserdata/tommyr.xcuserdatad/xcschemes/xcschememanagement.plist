@@ -19,10 +19,28 @@
 			<key>orderHint</key>
 			<integer>3</integer>
 		</dict>
+		<key>SystemwideAIKeyboard 1.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>4</integer>
+		</dict>
 		<key>SystemwideAIKeyboard.xcscheme_^#shared#^_</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>2</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>300000000000000000000010</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>300000000000000000000012</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>
