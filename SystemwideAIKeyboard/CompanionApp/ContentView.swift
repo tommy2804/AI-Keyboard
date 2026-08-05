@@ -9,6 +9,9 @@ struct ContentView: View {
             Text("Enable the keyboard in Settings to use it in eligible writing apps.")
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
+            Text("Swipe left or right across Space to switch between English and Hebrew.")
+                .multilineTextAlignment(.center)
+                .foregroundStyle(.secondary)
         }
         .padding()
     }

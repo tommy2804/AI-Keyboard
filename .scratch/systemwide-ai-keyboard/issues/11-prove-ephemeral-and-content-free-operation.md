@@ -2,7 +2,7 @@
 
 **What to build:** Make the completed typing and Improvement Request flows auditable against the project's privacy promise. A tester's writing remains Ephemeral Content, ordinary keyboard use causes no AI traffic, and operators receive only explicitly allowed Content-Free Telemetry.
 
-**Blocked by:** 05 — Polish native-feeling English input; 06 — Add numbers, symbols, and field-aware layouts; 09 — Safely apply or copy Writing Suggestions; 10 — Generate real suggestions through paid Gemini
+**Blocked by:** 05 — Polish native-feeling English input; 06 — Add numbers, symbols, and field-aware layouts; 09 — Safely apply or copy Writing Suggestions; 10 — Generate real suggestions through OpenRouter
 
 **Status:** ready-for-agent
 

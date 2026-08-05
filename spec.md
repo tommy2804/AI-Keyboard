@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-iPhone users need a systemwide English keyboard that remains useful for ordinary typing while offering an explicit, trustworthy way to improve writing with Gemini. The original concept combined grammar rewriting, automatic suggestions, direct API keys, and Soniox dictation inside a custom keyboard, but several parts conflict with the iOS extension boundary or create unacceptable privacy and credential risks.
+iPhone users need a systemwide English and Hebrew keyboard that remains useful for ordinary typing while offering an explicit, trustworthy way to improve writing with Gemini. The original concept combined grammar rewriting, automatic suggestions, direct API keys, and Soniox dictation inside a custom keyboard, but several parts conflict with the iOS extension boundary or create unacceptable privacy and credential risks.
 
 An iOS custom keyboard cannot access the microphone, cannot reliably read an entire input field, runs under a constrained extension process, and requires Full Access for networking. A Private Beta must therefore prove the systemwide writing workflow without pretending that the keyboard can provide dictation or whole-document editing. It must also avoid sending ordinary keystrokes to the network, exposing Gemini credentials on testers' devices, or retaining submitted writing.
 
@@ -12,7 +12,7 @@ An iOS custom keyboard cannot access the microphone, cannot reliably read an ent
 
 Build an invitation-only, iPhone-only Systemwide AI Keyboard with a SwiftUI Companion App and a purpose-built UIKit keyboard extension.
 
-The keyboard is a Functional English Keyboard first. It supports English QWERTY typing, capitalization, number and symbol layouts, punctuation, repeated deletion, basic auto-capitalization, common email and URL adaptations, and locally generated Spelling Suggestions. Local typing remains available in Local Mode when Full Access is disabled.
+The keyboard is a functional bilingual keyboard first. It supports English QWERTY and Hebrew typing, directional language switching from the space bar, English capitalization, number and symbol layouts, punctuation, repeated deletion, basic English auto-capitalization, common email and URL adaptations, and locally generated English Spelling Suggestions. Local typing remains available in Local Mode when Full Access is disabled.
 
 Gemini is invoked only through an explicit Improvement Request. The request uses selected text when the user has made a selection; otherwise it uses all surrounding text that the Writing App exposes at the cursor. This Draft Excerpt is visibly described as best-effort context and is never represented as the entire input field.
 
@@ -46,8 +46,8 @@ Draft Excerpts and Writing Suggestions are Ephemeral Content. They exist only in
 8. As a tester, I want the Companion App to report whether the keyboard is enabled, so that I can diagnose incomplete setup.
 9. As a tester, I want the Companion App to explain how to enable Full Access, so that Improve can become available.
 10. As a tester, I do not want to enter a Gemini API key, so that provider credentials are not placed on my device.
-11. As a typist, I want an English QWERTY layout, so that I can use the keyboard for ordinary writing.
-12. As a typist, I want lowercase, shift, and caps-lock states, so that capitalization behaves familiarly.
+11. As a typist, I want English QWERTY and standard Hebrew layouts in the same keyboard, with either horizontal swipe on Space toggling between English and Hebrew, so that I can change language without leaving the keyboard.
+12. As an English typist, I want lowercase, shift, and caps-lock states, so that capitalization behaves familiarly.
 13. As a typist, I want number and symbol pages, so that I can enter everyday non-letter characters.
 14. As a typist, I want common punctuation available without leaving the expected layout, so that normal writing is efficient.
 15. As a typist, I want backspace to repeat while held, so that deleting more than one character is practical.
@@ -104,10 +104,16 @@ Draft Excerpts and Writing Suggestions are Ephemeral Content. They exist only in
 - Build the Companion App with SwiftUI.
 - Build a purpose-built UIKit keyboard engine; do not use KeyboardKit.
 - Keep layout definitions as data consumed by the UIKit renderer so alphabetic, numeric, symbol, email, and URL variations do not require separate controller implementations.
-- Implement a Functional English Keyboard with:
-  - alphabetic lowercase, one-shot shift, and caps-lock states;
+- Implement a functional English and Hebrew keyboard with:
+  - English alphabetic lowercase, one-shot shift, and caps-lock states;
+  - a standard Hebrew alphabetic layout matching the reference structure: eight letters plus Delete on the centered top row, ten full-width letters on the middle row, and nine centered letters on the bottom row;
+  - all Hebrew final-form letters and no Hebrew Shift state;
+  - horizontal space-bar gestures that toggle between English and Hebrew as soon as either direction crosses the activation threshold, while a tap still inserts a space;
+  - persistent directional arrows on Space that respond to drag progress;
+  - an animated horizontal handoff between language layouts, replaced by an immediate transition when Reduce Motion is enabled;
+  - a visible active-language label on the space bar and a matching dynamic primary-language identifier;
   - numeric and symbol pages with deterministic transitions;
-  - punctuation appropriate to each page;
+  - punctuation appropriate to each page, with Question Mark returning immediately from the numeric page to the active language's alphabetic layout;
   - backspace tap and press-and-hold repeat;
   - basic sentence-start auto-capitalization;
   - adaptations based on common keyboard input traits, particularly email and URL entry;
@@ -257,7 +263,7 @@ Draft Excerpts and Writing Suggestions are Ephemeral Content. They exist only in
 ### Acceptance criteria
 
 - The keyboard installs through the Companion App, can be enabled, and appears in eligible Writing Apps on supported iPhones.
-- All agreed Functional English Keyboard keys and state transitions work in portrait and landscape on iOS 18 and the current iOS release.
+- All agreed English and Hebrew keyboard keys, language gestures, and state transitions work in portrait and landscape on iOS 18 and the current iOS release.
 - Local Mode performs no Firebase or Gemini network request during typing, spelling, layout changes, or Improve-unavailable interaction.
 - Connected typing also performs no AI request until Improve is explicitly tapped.
 - An Improvement Request captures the correct selection or exposed before/after context and rejects empty or oversized input.
@@ -359,7 +365,7 @@ Draft Excerpts and Writing Suggestions are Ephemeral Content. They exist only in
 - Microphone capture or dictation from the keyboard extension.
 - A Companion App dictation workaround.
 - iPad layouts, including docked, split, or floating keyboards.
-- Languages or layouts other than English QWERTY.
+- Languages or layouts other than English QWERTY and standard Hebrew.
 - Automatic Gemini requests after typing pauses.
 - Continuous keystroke transmission or cloud-based ordinary autocorrect.
 - Guaranteed access to an entire input field or document.

@@ -101,16 +101,44 @@ public protocol KeyboardDocumentProxy: AnyObject {
     /// when it is `nil`.
     var documentContextBeforeInput: String? { get }
 
+    /// Text the Writing App exposes immediately after the cursor.
+    ///
+    /// Withheld at least as often as the before-context, and never consulted by
+    /// typing — only an Improvement Request reads it.
+    var documentContextAfterInput: String? { get }
+
+    /// The user's current selection, or `nil` when nothing is selected.
+    var selectedText: String? { get }
+
     func insertText(_ text: String)
     func deleteBackward()
+
+    /// Moves the cursor by `offset` user-perceived characters.
+    ///
+    /// Needed only by guarded replacement, which must reach text *after* the
+    /// cursor to remove it. Typing never moves the cursor, so a Writing App
+    /// that ignores this still types correctly.
+    func adjustTextPosition(byCharacterOffset offset: Int)
+}
+
+public extension KeyboardDocumentProxy {
+    /// Writing Apps commonly expose neither, and typing needs neither, so both
+    /// default to withheld rather than forcing every conformance to say so.
+    var documentContextAfterInput: String? { nil }
+    var selectedText: String? { nil }
+
+    /// Typing-only conformances never move the cursor.
+    func adjustTextPosition(byCharacterOffset offset: Int) {}
 }
 
 public enum KeyboardKey: Hashable, Sendable {
+    /// An alphabetic glyph. Shift changes it only when the active language has
+    /// case; Hebrew letters still use this case for letter styling and speech.
     case letter(Character)
     /// A non-letter character key: digits, punctuation, and symbols.
     ///
-    /// Distinct from `.letter` because only letters follow shift state, take a
-    /// press callout, and read as "Letter x" to VoiceOver.
+    /// Distinct from `.letter` because letter keys take a press callout and
+    /// read as "Letter x" to VoiceOver.
     case character(String)
     case shift
     case backspace
@@ -131,6 +159,69 @@ public enum KeyboardPage: Hashable, Sendable {
     case alphabetic
     case numeric
     case symbol
+}
+
+/// The alphabetic language rendered by this keyboard extension.
+///
+/// This is independent of iOS's installed-keyboard list. The extension owns
+/// both layouts and tells UIKit which one is active through
+/// `primaryLanguageIdentifier`.
+public enum KeyboardLanguage: Hashable, Sendable {
+    case english
+    case hebrew
+
+    public var alternate: KeyboardLanguage {
+        switch self {
+        case .english:
+            return .hebrew
+        case .hebrew:
+            return .english
+        }
+    }
+
+    public var primaryLanguageIdentifier: String {
+        switch self {
+        case .english:
+            return "en-US"
+        case .hebrew:
+            return "he-IL"
+        }
+    }
+
+    public var spaceBarTitle: String {
+        switch self {
+        case .english:
+            return "English"
+        case .hebrew:
+            return "עברית"
+        }
+    }
+}
+
+public enum KeyboardSpaceSwipeDirection: Equatable, Sendable {
+    case left
+    case right
+}
+
+/// Classifies the direction of a horizontal gesture that began on the space
+/// bar. Either accepted direction toggles to the alternate language; retaining
+/// the direction lets the keyboard transition follow the user's finger.
+public enum KeyboardSpaceSwipe {
+    public static let minimumHorizontalTravel = 44.0
+    public static let maximumVerticalTravel = 22.0
+
+    public static func direction(
+        horizontalTravel: Double,
+        verticalTravel: Double
+    ) -> KeyboardSpaceSwipeDirection? {
+        guard abs(horizontalTravel) >= minimumHorizontalTravel,
+              abs(verticalTravel) <= maximumVerticalTravel,
+              abs(horizontalTravel) > abs(verticalTravel) else {
+            return nil
+        }
+
+        return horizontalTravel > 0 ? .right : .left
+    }
 }
 
 public enum KeyboardRowGeometry: Equatable {
@@ -169,12 +260,23 @@ public enum KeyboardFieldAdaptation: Hashable {
 /// new page or field adaptation is a change here rather than a new controller,
 /// which is what the architecture requires of layout definitions.
 public enum KeyboardLayoutData {
-    /// The alphabetic rows, lowercase. Case is applied at render time from
+    /// The English alphabetic rows, lowercase. Case is applied at render time from
     /// shift state, so the data stays a single source for both cases.
     static let alphabeticRows: [[KeyboardKey]] = [
         Array("qwertyuiop").map { .letter($0) },
         Array("asdfghjkl").map { .letter($0) },
         Array("zxcvbnm").map { .letter($0) }
+    ]
+
+    /// The Hebrew iPhone structure shown in the product reference.
+    ///
+    /// Delete ends the centered eight-letter top row, the ten-letter middle
+    /// row spans the keyboard, and the nine-letter bottom row is centered.
+    /// Every final-form letter has its own key and Hebrew has no Shift key.
+    static let hebrewAlphabeticRows: [[KeyboardKey]] = [
+        Array("קראטוןםפ").map { .letter($0) } + [.backspace],
+        Array("שדגכעיחלךף").map { .letter($0) },
+        Array("זסבהנמצתץ").map { .letter($0) }
     ]
 
     /// The numeric page, mirroring the iOS English set.
@@ -296,27 +398,77 @@ public enum KeyboardDeleteEscalation {
 
 /// The single top row's state.
 ///
-/// Only `.typing` exists in this version. The improving and results states
-/// arrive with the Improvement Request workflow; modelling the row as a state
-/// from the start is what keeps that a new case rather than a new surface.
+/// The row is one surface with three appearances rather than three surfaces.
+/// Every exit — dismissal, cancellation, a terminal error, or applying a
+/// suggestion — returns to `.typing`, so the row can never strand the user
+/// somewhere they cannot type from.
 public enum KeyboardTopRowState: Equatable {
     /// Local Spelling Suggestions alongside the Improve control.
     case typing
+    /// A request is in flight: progress and a cancel control, nothing else.
+    case improving
+    /// Labeled Grammar and Clarity controls for a completed request.
+    case results(KeyboardToolResults)
+}
+
+/// What happened when the user acted on a Writing Suggestion.
+///
+/// `expired` carries the text rather than copying it here, because the
+/// coordinator has no UIKit dependency and the pasteboard is the caller's to
+/// touch. That also keeps "what would be copied" assertable in tests without a
+/// real pasteboard.
+public enum KeyboardSuggestionOutcome: Equatable {
+    /// The Draft Excerpt was replaced. Nothing was copied.
+    case applied
+    /// The document had changed, so nothing was touched. Copy this text.
+    case expired(text: String, reason: KeyboardExpirationReason)
+    /// There was no visible suggestion to act on.
+    case nothingToApply
+}
+
+/// Why an Improvement Request could not be started or did not finish.
+///
+/// One type for both, because the row shows them identically: a short
+/// explanation and a return to Typing. Splitting capture problems from provider
+/// problems would be a distinction the interface never makes.
+public enum KeyboardImprovementError: Equatable {
+    /// Improve was tapped while it was unavailable.
+    case unavailable(KeyboardImproveUnavailability)
+    /// The excerpt could not be captured.
+    case rejected(KeyboardDraftExcerptRejection)
+    /// The request reached the client and failed.
+    case failed(KeyboardImprovementFailure)
+
+    public var explanation: String {
+        switch self {
+        case .unavailable(let unavailability):
+            return unavailability.explanation
+        case .rejected(let rejection):
+            return rejection.explanation
+        case .failed(let failure):
+            return failure.explanation
+        }
+    }
 }
 
 /// Why the Improve control cannot be used.
 ///
-/// Local Mode is the only reason in this version. The control stays visible and
-/// explains itself rather than disappearing, so a tester never reads missing AI
-/// as a defect.
+/// The control stays visible and explains itself rather than disappearing, so a
+/// tester never reads missing AI as a defect.
 public enum KeyboardImproveUnavailability: Equatable {
     /// Full Access is off, so no draft text may leave the device.
     case requiresFullAccess
+    /// The build has no improvement client, so there is nowhere to send a
+    /// Draft Excerpt. Distinct from Local Mode: this one is not the user's to
+    /// fix, so it must not tell them to change a setting.
+    case notConfigured
 
     public var explanation: String {
         switch self {
         case .requiresFullAccess:
             return "Improve needs Full Access. Typing and spelling still work."
+        case .notConfigured:
+            return "Improve isn't available in this build."
         }
     }
 }
@@ -340,18 +492,50 @@ public final class KeyboardSessionCoordinator {
     /// Absent when the host cannot offer on-device checking, which leaves the
     /// row with no candidates rather than failing.
     private let spellingProvider: (any KeyboardSpellingProvider)?
+    /// The only route a Draft Excerpt can take off the device.
+    ///
+    /// Absent leaves Improve permanently unavailable rather than failing at tap
+    /// time, which is what lets a build ship without a provider configured.
+    private let improvementClient: (any KeyboardImprovementClient)?
 
     public let needsInputModeSwitchKey: Bool
     public private(set) var shiftState: KeyboardShiftState = .off
     public private(set) var returnKeyTitle: String
     public private(set) var isDeleteRepeating = false
-    /// The character page on display. Only `.alphabetic` shows shift.
+    /// The character page on display. Only English `.alphabetic` shows Shift.
     public private(set) var page: KeyboardPage = .alphabetic
+    /// The alphabetic layout active inside this keyboard extension.
+    public private(set) var language: KeyboardLanguage = .english
     /// The adaptation the current field asks for, which reshapes the alphabetic
     /// bottom row without removing navigation or deletion controls.
     public private(set) var fieldAdaptation: KeyboardFieldAdaptation
-    /// The top row's state. Always `.typing` in this version.
+    /// The top row's state, which drives everything the row renders.
     public private(set) var topRowState: KeyboardTopRowState = .typing
+    /// The most recent error, cleared as soon as the user acts again.
+    ///
+    /// Held beside the state rather than as a state case: an error returns the
+    /// row to Typing immediately — the user must be able to keep writing — and
+    /// this is the message shown alongside it until they do.
+    public private(set) var improvementError: KeyboardImprovementError?
+    /// The in-memory snapshot behind the active request or visible results.
+    ///
+    /// Ephemeral Content. Cleared on every exit from the workflow, and never
+    /// written anywhere by this type.
+    public private(set) var improvementSnapshot: KeyboardImprovementSnapshot?
+    /// Which suggestion the results row is showing.
+    ///
+    /// The row has one line and a suggestion is a whole sentence, so the two
+    /// are paged rather than shown side by side. This lives here rather than in
+    /// the view because it decides what a tap acts on, and that is a decision
+    /// the coordinator owns.
+    public private(set) var visibleResultIndex = 0
+    /// The tool the main button will run.
+    ///
+    /// Sticky for the life of the session: picking a tool from the toolbox
+    /// changes what the button does and says until the user changes it again.
+    /// A fresh session starts on `KeyboardTool.default`, so a user who never
+    /// opens the toolbox has the keyboard they had before it existed.
+    public private(set) var selectedTool = KeyboardTool.default
     /// The Spelling Suggestions on offer, or `nil` when the current word has no
     /// useful candidate. The row shows no spelling controls when this is `nil`.
     public private(set) var spelling: KeyboardSpellingState?
@@ -360,6 +544,16 @@ public final class KeyboardSessionCoordinator {
     /// Read from runtime Full Access by the extension rather than from stored
     /// onboarding state, and re-read whenever the session refreshes.
     public private(set) var hasFullAccess: Bool
+
+    /// The in-flight request, retained so cancellation can stop it.
+    private var improvementTask: Task<Void, Never>?
+    /// Identifies the request a completion belongs to.
+    ///
+    /// A cancelled `Task` can already be past its last suspension point when
+    /// cancellation lands, so checking `isCancelled` is not enough to prove a
+    /// late result is ignored. Every completion compares this token against the
+    /// one it started with and drops itself if the session has moved on.
+    private var improvementRequestToken = 0
 
     private var lastShiftPressTimestamp: Double?
     /// Seconds the current backspace hold has been running, which drives the
@@ -374,6 +568,10 @@ public final class KeyboardSessionCoordinator {
         shiftState == .locked
     }
 
+    public var primaryLanguageIdentifier: String {
+        language.primaryLanguageIdentifier
+    }
+
     /// Whether the Improve control can be tapped.
     public var isImproveAvailable: Bool {
         improveUnavailability == nil
@@ -383,7 +581,15 @@ public final class KeyboardSessionCoordinator {
     ///
     /// The control is always rendered; this is what it says when disabled.
     public var improveUnavailability: KeyboardImproveUnavailability? {
-        hasFullAccess ? nil : .requiresFullAccess
+        // Full Access is checked first: it is the reason a user can act on, and
+        // a build without a client is a configuration fault they cannot.
+        if !hasFullAccess { return .requiresFullAccess }
+        return improvementClient == nil ? .notConfigured : nil
+    }
+
+    /// Whether a request is in flight.
+    public var isImproving: Bool {
+        topRowState == .improving
     }
 
     public init(
@@ -394,8 +600,10 @@ public final class KeyboardSessionCoordinator {
         fieldAdaptation: KeyboardFieldAdaptation = .standard,
         deleteRepeatScheduler: (any KeyboardRepeatScheduler)? = nil,
         spellingProvider: (any KeyboardSpellingProvider)? = nil,
+        improvementClient: (any KeyboardImprovementClient)? = nil,
         hasFullAccess: Bool = false
     ) {
+        self.improvementClient = improvementClient
         self.documentProxy = documentProxy
         self.onNextKeyboard = onNextKeyboard
         self.needsInputModeSwitchKey = needsInputModeSwitchKey
@@ -421,33 +629,83 @@ public final class KeyboardSessionCoordinator {
         self.hasFullAccess = hasFullAccess
     }
 
+    /// Selects one of the layouts owned by this extension.
+    ///
+    /// A real change returns to alphabetic input, clears capitalization, and
+    /// re-derives only the language-appropriate local typing state. It never
+    /// inserts, deletes, or otherwise inspects more document content than those
+    /// local features already use.
+    @discardableResult
+    public func switchLanguage(to language: KeyboardLanguage) -> Bool {
+        guard language != self.language else { return false }
+
+        self.language = language
+        page = .alphabetic
+        shiftState = .off
+        lastShiftPressTimestamp = nil
+        improvementError = nil
+        // Hebrew has no case. Enter it directly without consulting English
+        // sentence capitalization or briefly restoring an English Shift state.
+        if language == .english {
+            applyAutocapitalization()
+        }
+        refreshSpelling()
+        return true
+    }
+
     /// The rows for the current page and field adaptation.
     ///
-    /// Assembled from `KeyboardLayoutData`; the geometry vector is identical
-    /// across pages so the renderer's row structure never changes shape.
+    /// Assembled from `KeyboardLayoutData`; Hebrew moves Delete to its top row
+    /// and omits English Shift while keeping the same four-row shape.
     public var layout: KeyboardLayout {
         let characterRows: [[KeyboardKey]]
         let thirdRow: [KeyboardKey]
+        let firstRowGeometry: KeyboardRowGeometry
+        let secondRowGeometry: KeyboardRowGeometry
+        let thirdRowGeometry: KeyboardRowGeometry
 
         switch page {
         case .alphabetic:
-            characterRows = Array(KeyboardLayoutData.alphabeticRows.prefix(2))
-            thirdRow = [.shift] + KeyboardLayoutData.alphabeticRows[2] + [.backspace]
+            switch language {
+            case .english:
+                characterRows = Array(KeyboardLayoutData.alphabeticRows.prefix(2))
+                thirdRow = [.shift] + KeyboardLayoutData.alphabeticRows[2] + [.backspace]
+                firstRowGeometry = .fullWidth
+                secondRowGeometry = .indented
+                thirdRowGeometry = .modifier
+            case .hebrew:
+                characterRows = Array(KeyboardLayoutData.hebrewAlphabeticRows.prefix(2))
+                thirdRow = KeyboardLayoutData.hebrewAlphabeticRows[2]
+                firstRowGeometry = .indented
+                secondRowGeometry = .fullWidth
+                thirdRowGeometry = .indented
+            }
         case .numeric:
             characterRows = Array(KeyboardLayoutData.numericRows.prefix(2))
             thirdRow = [.switchToPage(.symbol)]
                 + KeyboardLayoutData.numericRows[2]
                 + [.backspace]
+            firstRowGeometry = .fullWidth
+            secondRowGeometry = .indented
+            thirdRowGeometry = .modifier
         case .symbol:
             characterRows = Array(KeyboardLayoutData.symbolRows.prefix(2))
             thirdRow = [.switchToPage(.numeric)]
                 + KeyboardLayoutData.symbolRows[2]
                 + [.backspace]
+            firstRowGeometry = .fullWidth
+            secondRowGeometry = .indented
+            thirdRowGeometry = .modifier
         }
 
         return KeyboardLayout(
             rows: characterRows + [thirdRow, actionRow],
-            geometries: [.fullWidth, .indented, .modifier, .action]
+            geometries: [
+                firstRowGeometry,
+                secondRowGeometry,
+                thirdRowGeometry,
+                .action
+            ]
         )
     }
 
@@ -495,6 +753,10 @@ public final class KeyboardSessionCoordinator {
     public func documentDidChange() {
         applyAutocapitalization()
         refreshSpelling()
+        // The user has moved on, so a previous request's explanation stops
+        // being the most useful thing the row can say. The request state itself
+        // is untouched: typing during a request is allowed.
+        improvementError = nil
     }
 
     /// Applies the Writing App's field adaptation.
@@ -537,7 +799,7 @@ public final class KeyboardSessionCoordinator {
         case .backspace:
             return "⌫"
         case .space:
-            return "space"
+            return language.spaceBarTitle
         case .returnKey:
             return returnKeyTitle
         case .nextKeyboard:
@@ -547,7 +809,7 @@ public final class KeyboardSessionCoordinator {
             // "123" / "#+=" / "ABC".
             switch target {
             case .alphabetic:
-                return "ABC"
+                return language == .english ? "ABC" : "אבג"
             case .numeric:
                 return "123"
             case .symbol:
@@ -566,6 +828,12 @@ public final class KeyboardSessionCoordinator {
     /// `timestamp` is supplied by the caller — the extension passes the touch
     /// event's time — so double-tap detection never reads the wall clock.
     public func press(_ key: KeyboardKey, timestamp: Double = 0) {
+        // Any key is the user moving on from a previous request's explanation.
+        // Cleared here rather than waiting for the Writing App to report the
+        // change back, which it is not obliged to do promptly. The request
+        // state itself is untouched: typing during a request is allowed.
+        improvementError = nil
+
         switch key {
         case .letter:
             documentProxy.insertText(title(for: key))
@@ -576,6 +844,11 @@ public final class KeyboardSessionCoordinator {
             // Punctuation and digits ignore shift and never consume a one-shot,
             // so "Hi. " then "1" leaves the pending capital for the next letter.
             documentProxy.insertText(text)
+            // Match the system keyboard's fast punctuation flow: Question Mark
+            // completes the temporary numbers-page visit and restores letters.
+            if text == "?", page != .alphabetic {
+                switchToPage(.alphabetic)
+            }
         case .shift:
             pressShift(timestamp: timestamp)
             return
@@ -619,7 +892,8 @@ public final class KeyboardSessionCoordinator {
     /// Recomputing does not apply anything: this is the whole of the automatic
     /// behavior, and it only ever changes what is *offered*.
     public func refreshSpelling() {
-        guard let spellingProvider,
+        guard language == .english,
+              let spellingProvider,
               let currentWord = KeyboardWordBoundary.currentWord(
                 before: documentProxy.documentContextBeforeInput
               ) else {
@@ -679,9 +953,270 @@ public final class KeyboardSessionCoordinator {
         return true
     }
 
+    // MARK: - Improvement Request
+
+    /// Submits a Draft Excerpt for Writing Suggestions.
+    ///
+    /// **This is the only method that can transmit writing content.** Nothing
+    /// else in this type touches `improvementClient`, so typing, pausing,
+    /// spelling, page switches, and document observation cannot reach the
+    /// network no matter what they do.
+    ///
+    /// Returns the started `Task` so callers — tests, and the extension's
+    /// teardown — can await or drop it. Returns `nil` when no request began.
+    @discardableResult
+    public func requestImprovement() -> Task<Void, Never>? {
+        if let improveUnavailability {
+            fail(with: .unavailable(improveUnavailability))
+            return nil
+        }
+        // Unreachable once available: `improveUnavailability` reports
+        // `.notConfigured` when this is absent.
+        guard let improvementClient else { return nil }
+        // One request per session. A second tap is ignored outright rather than
+        // replacing the first: the first is already transmitting, and silently
+        // abandoning it would leave the user's authorization spent on a result
+        // they never see.
+        guard !isImproving else { return nil }
+
+        // The document is read exactly once, here, at the moment the user
+        // authorizes it.
+        let documentSnapshot = KeyboardDocumentSnapshot(
+            selectedText: documentProxy.selectedText,
+            contextBeforeInput: documentProxy.documentContextBeforeInput,
+            contextAfterInput: documentProxy.documentContextAfterInput
+        )
+
+        let excerpt: KeyboardDraftExcerpt
+        switch KeyboardDraftExcerptCapture.capture(from: documentSnapshot) {
+        case .success(let captured):
+            excerpt = captured
+        case .failure(let rejection):
+            fail(with: .rejected(rejection))
+            return nil
+        }
+
+        improvementRequestToken += 1
+        let token = improvementRequestToken
+        improvementSnapshot = KeyboardImprovementSnapshot(excerpt: excerpt)
+        improvementError = nil
+        // Every result set opens on Grammar, so the row never inherits the page
+        // a previous request happened to be left on.
+        visibleResultIndex = 0
+        topRowState = .improving
+
+        let submittedText = excerpt.submittedText
+        // Captured now rather than read in the completion: the user may pick a
+        // different tool while this request is in flight, and the results must
+        // be labeled with the tool that actually produced them.
+        let tool = selectedTool
+        let task = Task { [weak self] in
+            do {
+                let results = try await improvementClient.results(
+                    for: submittedText,
+                    tool: tool
+                )
+                self?.finishImprovement(
+                    token: token,
+                    result: KeyboardSuggestionValidation.validate(
+                        results,
+                        for: submittedText
+                    )
+                )
+            } catch is CancellationError {
+                // Cancellation already cleared the state; a late arrival here
+                // must not resurrect it.
+                return
+            } catch let failure as KeyboardImprovementFailure {
+                self?.finishImprovement(token: token, result: .failure(failure))
+            } catch {
+                // A client that threw something outside the contract is still a
+                // provider failure, not a crash.
+                self?.finishImprovement(token: token, result: .failure(.providerFailure))
+            }
+        }
+        improvementTask = task
+        return task
+    }
+
+    /// Applies a completed request's outcome, unless the session moved on.
+    ///
+    /// The token check is what makes a cancelled or superseded request's late
+    /// completion a no-op rather than a surprise state change.
+    private func finishImprovement(
+        token: Int,
+        result: Result<KeyboardToolResults, KeyboardImprovementFailure>
+    ) {
+        guard token == improvementRequestToken, isImproving else { return }
+
+        improvementTask = nil
+
+        switch result {
+        case .success(let suggestions):
+            topRowState = .results(suggestions)
+        case .failure(let failure):
+            // A terminal error discards the excerpt with it: the request is
+            // over, so the content has no reason to stay in memory.
+            improvementSnapshot = nil
+            topRowState = .typing
+            improvementError = .failed(failure)
+        }
+    }
+
+    /// Abandons an in-flight request at the user's request.
+    ///
+    /// Clears the Ephemeral Content immediately rather than waiting for the
+    /// task to notice: the user asked for it gone, and the token bump
+    /// guarantees a completion already in flight is discarded.
+    public func cancelImprovement() {
+        guard isImproving else { return }
+        improvementTask?.cancel()
+        clearImprovement()
+    }
+
+    /// Dismisses visible results without applying them.
+    public func dismissImprovementResults() {
+        guard case .results = topRowState else { return }
+        clearImprovement()
+    }
+
+    /// Shows the result at `index` in the results row.
+    ///
+    /// Paging only changes what is displayed; it never touches the document or
+    /// the snapshot, so moving between results is free. An out-of-range index is
+    /// ignored rather than clamped, so a stale control cannot silently act on a
+    /// different result than the one it names.
+    public func showResult(at index: Int) {
+        guard case .results(let results) = topRowState,
+              index >= 0, index < results.count else { return }
+        visibleResultIndex = index
+    }
+
+    /// Moves to the next result, wrapping at the end.
+    public func showNextResult() {
+        guard case .results(let results) = topRowState else { return }
+        visibleResultIndex = results.index(after: visibleResultIndex)
+    }
+
+    /// Moves to the previous result, wrapping at the start.
+    public func showPreviousResult() {
+        guard case .results(let results) = topRowState else { return }
+        visibleResultIndex = results.index(before: visibleResultIndex)
+    }
+
+    /// Picks the tool the main button runs.
+    ///
+    /// Any visible results belong to the previous tool, so they are cleared:
+    /// leaving a Grammar Suggestion on screen under a button that now says
+    /// "Translate" would invite the user to apply one thinking it was the other.
+    /// A request already in flight is abandoned for the same reason.
+    public func selectTool(_ tool: KeyboardTool) {
+        guard tool != selectedTool else { return }
+        selectedTool = tool
+        clearImprovement()
+    }
+
+    /// Acts on the visible Writing Suggestion.
+    ///
+    /// Replaces the Draft Excerpt when the document still matches the snapshot
+    /// that produced the suggestion. When anything has changed the suggestion
+    /// is an Expired Suggestion: it is returned for the caller to copy, and the
+    /// document is left completely alone.
+    ///
+    /// **The guard runs before any command is issued.** There is no partial
+    /// application and no best-effort fallback — a mismatch means the user's
+    /// text is not touched at all, because the alternative is deleting
+    /// something they wrote after the request went out.
+    ///
+    /// Either outcome ends the workflow and returns the row to Typing, so the
+    /// Ephemeral Content does not outlive the decision.
+    @discardableResult
+    public func applyVisibleSuggestion() -> KeyboardSuggestionOutcome {
+        guard case .results(let results) = topRowState,
+              let snapshot = improvementSnapshot,
+              visibleResultIndex < results.count else {
+            return .nothingToApply
+        }
+
+        let suggestion = results.text(at: visibleResultIndex)
+        let current = KeyboardDocumentSnapshot(
+            selectedText: documentProxy.selectedText,
+            contextBeforeInput: documentProxy.documentContextBeforeInput,
+            contextAfterInput: documentProxy.documentContextAfterInput
+        )
+
+        switch KeyboardReplacementGuard.plan(
+            for: suggestion,
+            snapshot: snapshot,
+            current: current
+        ) {
+        case .success(let plan):
+            perform(plan)
+            clearImprovement()
+            // Spelling and capitalization are derived from a document that just
+            // changed underneath them.
+            refreshSpelling()
+            applyAutocapitalization()
+            return .applied
+
+        case .failure(let reason):
+            // Nothing was mutated: the guard failed before `perform` was
+            // reached. The text goes to the caller for the clipboard instead.
+            clearImprovement()
+            return .expired(text: suggestion, reason: reason)
+        }
+    }
+
+    /// Issues a plan's commands in the only order that is safe.
+    ///
+    /// Cursor first, then deletion, then insertion. Doing this any other way
+    /// would either delete from the wrong place or insert into text that is
+    /// about to be removed.
+    private func perform(_ plan: KeyboardReplacementPlan) {
+        if plan.forwardCursorSteps != 0 {
+            documentProxy.adjustTextPosition(byCharacterOffset: plan.forwardCursorSteps)
+        }
+        for _ in 0..<plan.deleteBackwardCount {
+            documentProxy.deleteBackward()
+        }
+        documentProxy.insertText(plan.insertion)
+        if plan.trailingCursorSteps != 0 {
+            documentProxy.adjustTextPosition(byCharacterOffset: -plan.trailingCursorSteps)
+        }
+    }
+
+    /// Clears every trace of the workflow and returns the row to Typing.
+    ///
+    /// The single exit used by cancellation, dismissal, applying a suggestion,
+    /// view disappearance, and session teardown, so no path can clear part of
+    /// the state and leave the rest behind.
+    public func clearImprovement() {
+        improvementTask?.cancel()
+        improvementTask = nil
+        // Invalidates any completion still in flight.
+        improvementRequestToken += 1
+        improvementSnapshot = nil
+        improvementError = nil
+        visibleResultIndex = 0
+        topRowState = .typing
+    }
+
+    /// Clears the error message once the user has moved on from it.
+    public func clearImprovementError() {
+        improvementError = nil
+    }
+
+    private func fail(with error: KeyboardImprovementError) {
+        improvementSnapshot = nil
+        topRowState = .typing
+        improvementError = error
+    }
+
     // MARK: - Capitalization
 
     private func pressShift(timestamp: Double) {
+        guard language == .english else { return }
+
         let isDoubleTap = lastShiftPressTimestamp.map {
             timestamp - $0 <= Self.capsLockTapWindow
         } ?? false
@@ -707,6 +1242,11 @@ public final class KeyboardSessionCoordinator {
     /// Caps lock outranks auto-capitalization, and an explicit `.oneShot` is
     /// never downgraded — only `.off` is promoted.
     private func applyAutocapitalization() {
+        guard language == .english else {
+            shiftState = .off
+            lastShiftPressTimestamp = nil
+            return
+        }
         guard shiftState == .off else { return }
         guard Self.shouldAutocapitalize(before: documentProxy.documentContextBeforeInput) else { return }
         shiftState = .oneShot

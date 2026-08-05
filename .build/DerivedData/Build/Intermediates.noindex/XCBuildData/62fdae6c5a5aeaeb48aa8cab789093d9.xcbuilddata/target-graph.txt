@@ -1,7 +1,0 @@
-Target dependency graph (3 targets)
-Target 'SystemwideAIKeyboard' in project 'SystemwideAIKeyboard'
-➜ Explicit dependency on target 'KeyboardExtension' in project 'SystemwideAIKeyboard'
-➜ Implicit dependency on target 'KeyboardCore' in project 'SystemwideAIKeyboard' via file 'KeyboardCore.framework' in build phase 'Copy Files'
-Target 'KeyboardExtension' in project 'SystemwideAIKeyboard'
-➜ Explicit dependency on target 'KeyboardCore' in project 'SystemwideAIKeyboard'
-Target 'KeyboardCore' in project 'SystemwideAIKeyboard' (no dependencies)

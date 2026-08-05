@@ -6,6 +6,46 @@
     "pch" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardCoreTests-primary-Bridging-header.pch",
     "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardCoreTests-primary.swiftdeps"
   },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCoreTests/ImprovementEndToEndTests.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/ImprovementEndToEndTests~partial.swiftmodule"
+  },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCoreTests/KeyboardImprovementTests.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardImprovementTests~partial.swiftmodule"
+  },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCoreTests/KeyboardOpenRouterClientTests.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardOpenRouterClientTests~partial.swiftmodule"
+  },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCoreTests/KeyboardReplacementTests.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardReplacementTests~partial.swiftmodule"
+  },
   "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCoreTests/KeyboardSessionCoordinatorTests.swift" : {
     "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardSessionCoordinatorTests.swiftconstvalues",
     "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphonesimulator/KeyboardCoreTests.build/Objects-normal/x86_64/KeyboardSessionCoordinatorTests.d",

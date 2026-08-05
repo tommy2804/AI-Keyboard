@@ -125,6 +125,25 @@ final class KeyboardSpellingCoordinatorTests: XCTestCase {
         XCTAssertEqual(context.coordinator.spelling?.candidates, ["world", "wold", "word"])
     }
 
+    func testSwitchingToHebrewClearsEnglishCandidatesWithoutConsultingTheProvider() {
+        let context = makeContext(
+            documentContextBeforeInput: "wrold",
+            candidates: ["wrold": ["world"]]
+        )
+        XCTAssertNotNil(context.coordinator.spelling)
+        let requestedWordsBeforeSwitch = context.provider.requestedWords
+
+        context.coordinator.switchLanguage(to: .hebrew)
+        context.coordinator.documentDidChange()
+
+        XCTAssertNil(context.coordinator.spelling)
+        XCTAssertEqual(
+            context.provider.requestedWords,
+            requestedWordsBeforeSwitch,
+            "Hebrew mode asked the English spelling provider for candidates"
+        )
+    }
+
     func testNoMoreThanThreeCandidatesAreOffered() {
         let context = makeContext(
             documentContextBeforeInput: "wrold",
@@ -590,6 +609,9 @@ final class KeyboardSpellingCoordinatorTests: XCTestCase {
             documentProxy: proxy,
             onNextKeyboard: {},
             spellingProvider: provider,
+            // These tests are about Full Access, so the client is present and
+            // Full Access is the only thing that can make Improve unavailable.
+            improvementClient: KeyboardDevelopmentImprovementClient(),
             hasFullAccess: hasFullAccess
         )
         return SpellingContext(coordinator: coordinator, proxy: proxy, provider: provider)
@@ -633,4 +655,3 @@ private final class FakeSpellingProvider: KeyboardSpellingProvider {
         return candidatesByWord[word] ?? []
     }
 }
-

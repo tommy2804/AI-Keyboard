@@ -8,9 +8,13 @@ This context describes a writing keyboard that works across eligible iOS apps an
 The user-selected keyboard used for ordinary text entry and AI-assisted writing across eligible iOS apps.
 _Avoid_: Keyboard app, Soniox keyboard
 
-**Functional English Keyboard**:
-The ordinary typing capability within the Systemwide AI Keyboard, including English QWERTY letters, capitalization, numbers, symbols, punctuation, repeated deletion, and common email and URL adaptations.
-_Avoid_: Minimal keyboard, AI panel
+**Functional Bilingual Keyboard**:
+The ordinary English and Hebrew typing capability within the Systemwide AI Keyboard, including letters, English capitalization, numbers, symbols, punctuation, repeated deletion, and common email and URL adaptations.
+_Avoid_: Functional English Keyboard, minimal keyboard, AI panel
+
+**Keyboard Language**:
+The active English or Hebrew alphabetic layout within the Systemwide AI Keyboard. It is distinct from another keyboard installed in iOS.
+_Avoid_: iOS keyboard, input mode
 
 **Local Mode**:
 The keyboard's operating mode when Full Access is unavailable. Ordinary typing and Spelling Suggestions remain available, and no draft text leaves the device.

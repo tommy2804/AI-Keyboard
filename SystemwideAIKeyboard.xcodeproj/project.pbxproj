@@ -18,6 +18,17 @@
 		500000000000000000000009 /* KeyboardExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 300000000000000000000008 /* KeyboardExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		50000000000000000000000A /* KeyboardSpelling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000D /* KeyboardSpelling.swift */; };
 		50000000000000000000000B /* KeyboardSpellingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000E /* KeyboardSpellingTests.swift */; };
+		50000000000000000000000C /* KeyboardImprovement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000F /* KeyboardImprovement.swift */; };
+		50000000000000000000000D /* KeyboardImprovementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000020 /* KeyboardImprovementTests.swift */; };
+		50000000000000000000000E /* ImprovementEndToEndTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000021 /* ImprovementEndToEndTests.swift */; };
+		50000000000000000000000F /* KeyboardReplacementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000022 /* KeyboardReplacementTests.swift */; };
+		500000000000000000000062 /* KeyboardTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000062 /* KeyboardTool.swift */; };
+		500000000000000000000050 /* KeyboardOpenRouterClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000050 /* KeyboardOpenRouterClient.swift */; };
+		500000000000000000000051 /* LocalSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000051 /* LocalSecrets.swift */; };
+		500000000000000000000061 /* KeyboardToolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000061 /* KeyboardToolTests.swift */; };
+		500000000000000000000063 /* KeyboardToolResultsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000063 /* KeyboardToolResultsTests.swift */; };
+		500000000000000000000064 /* KeyboardToolboxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000064 /* KeyboardToolboxTests.swift */; };
+		500000000000000000000060 /* KeyboardOpenRouterClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -77,6 +88,17 @@
 		30000000000000000000000C /* KeyboardCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KeyboardCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		30000000000000000000000D /* KeyboardSpelling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSpelling.swift; sourceTree = "<group>"; };
 		30000000000000000000000E /* KeyboardSpellingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSpellingTests.swift; sourceTree = "<group>"; };
+		30000000000000000000000F /* KeyboardImprovement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardImprovement.swift; sourceTree = "<group>"; };
+		300000000000000000000020 /* KeyboardImprovementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardImprovementTests.swift; sourceTree = "<group>"; };
+		300000000000000000000021 /* ImprovementEndToEndTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImprovementEndToEndTests.swift; sourceTree = "<group>"; };
+		300000000000000000000022 /* KeyboardReplacementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardReplacementTests.swift; sourceTree = "<group>"; };
+		300000000000000000000062 /* KeyboardTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardTool.swift; sourceTree = "<group>"; };
+		300000000000000000000050 /* KeyboardOpenRouterClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardOpenRouterClient.swift; sourceTree = "<group>"; };
+		300000000000000000000051 /* LocalSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSecrets.swift; sourceTree = "<group>"; };
+		300000000000000000000061 /* KeyboardToolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolTests.swift; sourceTree = "<group>"; };
+		300000000000000000000063 /* KeyboardToolResultsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolResultsTests.swift; sourceTree = "<group>"; };
+		300000000000000000000064 /* KeyboardToolboxTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolboxTests.swift; sourceTree = "<group>"; };
+		300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardOpenRouterClientTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -139,6 +161,9 @@
 			children = (
 				300000000000000000000003 /* KeyboardSessionCoordinator.swift */,
 				30000000000000000000000D /* KeyboardSpelling.swift */,
+				30000000000000000000000F /* KeyboardImprovement.swift */,
+				300000000000000000000050 /* KeyboardOpenRouterClient.swift */,
+				300000000000000000000062 /* KeyboardTool.swift */,
 			);
 			path = SystemwideAIKeyboard/KeyboardCore;
 			sourceTree = "<group>";
@@ -147,6 +172,7 @@
 			isa = PBXGroup;
 			children = (
 				300000000000000000000004 /* KeyboardViewController.swift */,
+				300000000000000000000051 /* LocalSecrets.swift */,
 			);
 			path = SystemwideAIKeyboard/KeyboardExtension;
 			sourceTree = "<group>";
@@ -156,6 +182,13 @@
 			children = (
 				300000000000000000000005 /* KeyboardSessionCoordinatorTests.swift */,
 				30000000000000000000000E /* KeyboardSpellingTests.swift */,
+				300000000000000000000020 /* KeyboardImprovementTests.swift */,
+				300000000000000000000021 /* ImprovementEndToEndTests.swift */,
+				300000000000000000000022 /* KeyboardReplacementTests.swift */,
+				300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */,
+				300000000000000000000064 /* KeyboardToolboxTests.swift */,
+				300000000000000000000063 /* KeyboardToolResultsTests.swift */,
+				300000000000000000000061 /* KeyboardToolTests.swift */,
 			);
 			path = SystemwideAIKeyboard/KeyboardCoreTests;
 			sourceTree = "<group>";
@@ -317,6 +350,9 @@
 			files = (
 				500000000000000000000001 /* KeyboardSessionCoordinator.swift in Sources */,
 				50000000000000000000000A /* KeyboardSpelling.swift in Sources */,
+				50000000000000000000000C /* KeyboardImprovement.swift in Sources */,
+				500000000000000000000050 /* KeyboardOpenRouterClient.swift in Sources */,
+				500000000000000000000062 /* KeyboardTool.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -325,6 +361,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				500000000000000000000004 /* KeyboardViewController.swift in Sources */,
+				500000000000000000000051 /* LocalSecrets.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -334,6 +371,13 @@
 			files = (
 				500000000000000000000005 /* KeyboardSessionCoordinatorTests.swift in Sources */,
 				50000000000000000000000B /* KeyboardSpellingTests.swift in Sources */,
+				50000000000000000000000D /* KeyboardImprovementTests.swift in Sources */,
+				50000000000000000000000E /* ImprovementEndToEndTests.swift in Sources */,
+				500000000000000000000060 /* KeyboardOpenRouterClientTests.swift in Sources */,
+				500000000000000000000064 /* KeyboardToolboxTests.swift in Sources */,
+				500000000000000000000063 /* KeyboardToolResultsTests.swift in Sources */,
+				500000000000000000000061 /* KeyboardToolTests.swift in Sources */,
+				50000000000000000000000F /* KeyboardReplacementTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

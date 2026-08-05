@@ -984,6 +984,135 @@ final class KeyboardSessionCoordinatorTests: XCTestCase {
         }
     }
 
+    // MARK: - Language switching
+
+    func testKeyboardStartsInEnglishAndUsesTheEnglishSpaceBarLabel() {
+        let context = makeCoordinator(documentContextBeforeInput: "existing")
+
+        XCTAssertEqual(context.coordinator.language, .english)
+        XCTAssertEqual(context.coordinator.title(for: .space), "English")
+        XCTAssertEqual(context.coordinator.primaryLanguageIdentifier, "en-US")
+    }
+
+    func testSwitchingToHebrewBuildsTheStandardHebrewLetterLayoutWithoutShift() {
+        let context = makeCoordinator(documentContextBeforeInput: "existing")
+
+        context.coordinator.switchLanguage(to: .hebrew)
+
+        XCTAssertEqual(context.coordinator.language, .hebrew)
+        XCTAssertEqual(context.coordinator.title(for: .space), "עברית")
+        XCTAssertEqual(context.coordinator.primaryLanguageIdentifier, "he-IL")
+        XCTAssertEqual(
+            context.coordinator.layout.rows[0],
+            Array("קראטוןםפ").map { .letter($0) } + [.backspace]
+        )
+        XCTAssertEqual(
+            context.coordinator.layout.rows[1],
+            Array("שדגכעיחלךף").map { .letter($0) }
+        )
+        XCTAssertEqual(
+            context.coordinator.layout.rows[2],
+            Array("זסבהנמצתץ").map { .letter($0) }
+        )
+        XCTAssertFalse(context.coordinator.layout.rows.flatMap { $0 }.contains(.shift))
+        XCTAssertEqual(
+            context.coordinator.layout.geometries,
+            [.indented, .fullWidth, .indented, .action]
+        )
+    }
+
+    func testHebrewLettersInsertTheirVisibleCharacters() {
+        let context = makeCoordinator(documentContextBeforeInput: "existing")
+        context.coordinator.switchLanguage(to: .hebrew)
+
+        let letterKeys = context.coordinator.layout.rows
+            .flatMap { $0 }
+            .filter { key in
+                if case .letter = key { return true }
+                return false
+            }
+
+        for key in letterKeys {
+            context.coordinator.press(key)
+        }
+
+        XCTAssertEqual(
+            context.proxy.insertedText,
+            letterKeys.map { context.coordinator.title(for: $0) }
+        )
+    }
+
+    func testCenteredHebrewRowsKeepTheSameKeyWidthAsTheFullMiddleRow() {
+        for width in [320.0, 375.0, 402.0, 430.0] {
+            let metrics = KeyboardVisualMetrics(
+                availableWidth: width,
+                verticalProfile: .regular
+            )
+            let centeredRowWidth = width
+                - (metrics.horizontalInset * 2)
+                - (metrics.secondRowSideInset * 2)
+            let centeredKeyWidth = (
+                centeredRowWidth - (metrics.horizontalSpacing * 8)
+            ) / 9
+
+            XCTAssertEqual(
+                centeredKeyWidth,
+                metrics.letterKeyWidth,
+                accuracy: 0.001,
+                "centered Hebrew keys changed size at width \(width)"
+            )
+        }
+    }
+
+    func testSwitchingLanguagesReturnsToLettersWithoutTouchingTheDocument() {
+        let context = makeCoordinator(documentContextBeforeInput: "existing")
+        context.coordinator.switchToPage(.symbol)
+
+        XCTAssertTrue(context.coordinator.switchLanguage(to: .hebrew))
+
+        XCTAssertEqual(context.coordinator.page, .alphabetic)
+        XCTAssertEqual(context.coordinator.shiftState, .off)
+        XCTAssertEqual(context.proxy.insertedText, [])
+        XCTAssertEqual(context.proxy.deleteBackwardCalls, 0)
+        XCTAssertFalse(
+            context.coordinator.switchLanguage(to: .hebrew),
+            "selecting the active language should not rebuild the keyboard"
+        )
+
+        context.coordinator.switchToPage(.numeric)
+        XCTAssertTrue(context.coordinator.switchLanguage(to: .english))
+        XCTAssertEqual(context.coordinator.language, .english)
+        XCTAssertEqual(context.coordinator.page, .alphabetic)
+        XCTAssertEqual(context.coordinator.title(for: .space), "English")
+        XCTAssertEqual(context.proxy.insertedText, [])
+        XCTAssertEqual(context.proxy.deleteBackwardCalls, 0)
+    }
+
+    func testSpaceSwipeRecognizesBothHorizontalDirections() {
+        XCTAssertEqual(
+            KeyboardSpaceSwipe.direction(horizontalTravel: 44, verticalTravel: 0),
+            .right
+        )
+        XCTAssertEqual(
+            KeyboardSpaceSwipe.direction(horizontalTravel: -44, verticalTravel: 0),
+            .left
+        )
+    }
+
+    func testLanguageToggleMovesBetweenEnglishAndHebrew() {
+        XCTAssertEqual(KeyboardLanguage.english.alternate, .hebrew)
+        XCTAssertEqual(KeyboardLanguage.hebrew.alternate, .english)
+    }
+
+    func testSpaceSwipeRejectsShortOrVerticalMovement() {
+        XCTAssertNil(
+            KeyboardSpaceSwipe.direction(horizontalTravel: 43, verticalTravel: 0)
+        )
+        XCTAssertNil(
+            KeyboardSpaceSwipe.direction(horizontalTravel: 80, verticalTravel: 23)
+        )
+    }
+
     // MARK: - Emitted characters
 
     func testNumericPageEmitsEveryOneOfItsCharacters() {

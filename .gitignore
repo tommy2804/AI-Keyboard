@@ -1,0 +1,14 @@
+# Local secrets. This file holds a real API key and must never be committed.
+SystemwideAIKeyboard/KeyboardExtension/LocalSecrets.swift
+
+# Xcode build output
+.build/
+DerivedData/
+build/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+.DS_Store

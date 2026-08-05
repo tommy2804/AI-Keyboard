@@ -6,7 +6,7 @@
 	<integer>12</integer>
 	<key>logs</key>
 	<dict>
-		<key>F1303761-547F-421C-9B28-AE00C2164025</key>
+		<key>2C957491-C226-4890-AC46-9E3965F138BD</key>
 		<dict>
 			<key>className</key>
 			<string>IDECommandLineBuildLog</string>
@@ -15,7 +15,7 @@
 			<key>domainType</key>
 			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
 			<key>fileName</key>
-			<string>F1303761-547F-421C-9B28-AE00C2164025.xcactivitylog</string>
+			<string>2C957491-C226-4890-AC46-9E3965F138BD.xcactivitylog</string>
 			<key>hasPrimaryLog</key>
 			<true/>
 			<key>primaryObservable</key>
@@ -40,13 +40,13 @@
 			<key>signature</key>
 			<string>Testing project SystemwideAIKeyboard with scheme KeyboardCoreTests</string>
 			<key>timeStartedRecording</key>
-			<real>807556082.54494596</real>
+			<real>807611686.70846498</real>
 			<key>timeStoppedRecording</key>
-			<real>807556083.72417295</real>
+			<real>807611689.15600204</real>
 			<key>title</key>
 			<string>Testing project SystemwideAIKeyboard with scheme KeyboardCoreTests</string>
 			<key>uniqueIdentifier</key>
-			<string>F1303761-547F-421C-9B28-AE00C2164025</string>
+			<string>2C957491-C226-4890-AC46-9E3965F138BD</string>
 		</dict>
 	</dict>
 </dict>
