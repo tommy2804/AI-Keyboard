@@ -5,6 +5,66 @@
 	<key>logFormatVersion</key>
 	<integer>12</integer>
 	<key>logs</key>
-	<dict/>
+	<dict>
+		<key>ACF0BA3A-B152-472C-A5E1-4BC40324E7F2</key>
+		<dict>
+			<key>auxiliaryLogUniqueIdentifier</key>
+			<string>F1303761-547F-421C-9B28-AE00C2164025</string>
+			<key>auxiliaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>className</key>
+			<string>IDESchemeActionsInvocationRecord</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>com.apple.dt.unit.cocoaUnitTest</string>
+			<key>fileName</key>
+			<string>Test-KeyboardCoreTests-2026.08.04_20-08-02-+0300.xcresult</string>
+			<key>hasAuxiliaryLog</key>
+			<true/>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>SystemwideAIKeyboard project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>KeyboardCoreTests</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Test KeyboardCoreTests</string>
+			<key>timeStartedRecording</key>
+			<real>807556082.54527497</real>
+			<key>timeStoppedRecording</key>
+			<real>807556085.15246606</real>
+			<key>title</key>
+			<string>Test KeyboardCoreTests</string>
+			<key>uniqueIdentifier</key>
+			<string>ACF0BA3A-B152-472C-A5E1-4BC40324E7F2</string>
+		</dict>
+	</dict>
 </dict>
 </plist>

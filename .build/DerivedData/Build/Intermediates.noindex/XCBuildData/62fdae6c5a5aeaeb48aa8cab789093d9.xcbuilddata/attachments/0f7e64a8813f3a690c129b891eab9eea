@@ -1,0 +1,4 @@
+framework module KeyboardCore {
+  header "KeyboardCore-Swift.h"
+  requires objc
+}

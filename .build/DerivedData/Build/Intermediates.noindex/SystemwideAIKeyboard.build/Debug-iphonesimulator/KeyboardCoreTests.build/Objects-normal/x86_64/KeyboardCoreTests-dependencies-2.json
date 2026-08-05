@@ -2,586 +2,548 @@
   {
     "isFramework" : true,
     "moduleName" : "Accessibility",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Accessibility.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Accessibility.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Combine",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Combine.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Combine.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "CoreFoundation",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreFoundation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreFoundation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreGraphics",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreGraphics.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreGraphics.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "CoreImage",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreImage.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreImage.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreText",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreText.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreText.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreTransferable",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreTransferable.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreTransferable.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreVideo",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/CoreVideo.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/CoreVideo.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Darwin",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Darwin.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Darwin.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "DataDetection",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/DataDetection.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/DataDetection.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "DeveloperToolsSupport",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/DeveloperToolsSupport.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/DeveloperToolsSupport.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Dispatch",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Dispatch.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Dispatch.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "FileProvider",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/FileProvider.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/FileProvider.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Foundation",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Foundation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Foundation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "KeyboardCore",
-    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/Build\/Products\/Debug-iphonesimulator\/KeyboardCore.framework\/Modules\/KeyboardCore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/Build\/Products\/Debug-iphonesimulator\/KeyboardCore.framework\/Modules\/KeyboardCore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Metal",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Metal.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Metal.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "OSLog",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/OSLog.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/OSLog.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "ObjectiveC",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/ObjectiveC.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/ObjectiveC.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Observation",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Observation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Observation.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "QuartzCore",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/QuartzCore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
-  },
-  {
-    "isFramework" : false,
-    "moduleName" : "Spatial",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Spatial.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/QuartzCore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Swift",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Swift.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Swift.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "SwiftOnoneSupport",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/SwiftOnoneSupport.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/SwiftOnoneSupport.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "SwiftUICore",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/SwiftUICore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/SwiftUICore.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Symbols",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/Symbols.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/Symbols.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "System",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/System.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/System.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "UIKit",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/UIKit.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/UIKit.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "UniformTypeIdentifiers",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/UniformTypeIdentifiers.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/UniformTypeIdentifiers.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "XCTest",
-    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCTest-2XN2QGWITYRXD.swiftmodule"
+    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCTest-3KUF28XP9J82D.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "XCUIAutomation",
-    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCUIAutomation-3K6DYCFS9UTOV.swiftmodule"
+    "modulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCUIAutomation-1O4OXGI9NF521.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "XPC",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/XPC.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/XPC.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_Builtin_float",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_Builtin_float.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_Builtin_float.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_Concurrency",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_Concurrency.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_Concurrency.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation1",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_DarwinFoundation1.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_DarwinFoundation1.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation2",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_DarwinFoundation2.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_DarwinFoundation2.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation3",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_DarwinFoundation3.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_DarwinFoundation3.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_StringProcessing",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/_StringProcessing.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/_StringProcessing.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "os",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/os.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
-  },
-  {
-    "isFramework" : false,
-    "moduleName" : "simd",
-    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.5\/simd.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
+    "modulePath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/swift\/iphonesimulator\/prebuilt-modules\/26.2\/os.swiftmodule\/x86_64-apple-ios-simulator.swiftmodule"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Accessibility-7RQUF61PPPDBDXZMQHPC1XXNG.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Accessibility-EU3KU0F58VP2IY2Y0OFP8QK67.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Accessibility"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CFNetwork-1WMDQHK1NWFYGE0OK4TIKS344.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CFNetwork-3AXPVB68GCFZYUR59TLBLIC6Y.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CFNetwork"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreFoundation-9OJ6KVWO1RH8ZJZJAPM1NIW5Y.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreFoundation-5W739U7EPAREV4NYUCM3UHNIW.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreFoundation"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreGraphics-9XABQFMXC00D9IJS1VXIAMMWB.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreGraphics-2OO301RW1NH0FICRPE0EO46LT.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreGraphics"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreImage-47DPPAVKM0XAGG3OW28Q2LN4M.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreImage-F10JUMQYBMA5KJU2WNY24W07Y.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreImage"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreText-7IJ2I8YTWJT6L9X9TNVBU9MK6.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreText-8OGVQ6X4ZQM922CT2VOFLZU2F.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreText"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreTransferable-5B54ORV8NBX9M42RED1HIZU8R.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreTransferable-DDJMTVPONKLKTUSYPFYZH7939.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreTransferable"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreVideo-2YRMHY2CI1KP4M9RRSSKMZ3XF.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/CoreVideo-2NWUEH0CKX7NWK2ZVNT3316FA.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreVideo"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/Darwin.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Darwin-85J768LA1MX3ZMHKKLV8YNIS4.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Darwin-17MBQTSE6FD6E5INZA77SWPKO.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Darwin"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/DataDetection-4MW5C55QC28U8ALIEDWQKJL11.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/DataDetection-6NR45S2R5W1E8IG9FI8A6MR5F.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "DataDetection"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/DeveloperToolsSupport-9YECQ0O48Y1CO100N1HQPOTPI.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/DeveloperToolsSupport-1GLDCGI8T5SW94YPS6GA2L010.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "DeveloperToolsSupport"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/dispatch.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Dispatch-B8SOOVPU0VIRLM6CKPROSDJKG.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Dispatch-165PNW65PPACQS4BTJMFPBHV9.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Dispatch"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/FileProvider.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/FileProvider-9XG9JO3TUAIKBN2ZAUGJNG7V2.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/FileProvider-EIUE6A8C5D2A67HO3CN354DT3.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "FileProvider"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Foundation-DQM8YYAP3G8W6EEM37G3OIEPF.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Foundation-BTKICMN7WCATJL57T1I4KR5E1.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Foundation"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/IOSurface-CQEF45LHHEM6YYI3XLIFQMDGW.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/IOSurface-CDAU56JUTZEM9DEJBA5DCRGT5.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "IOSurface"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ImageIO-AMQ8RUO0HRNEW72HZDN047WJ5.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ImageIO-1D7F25W4Y7BLGJQJFSS518XLP.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ImageIO"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinBasic.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/MachO-ELI97B4SCMXWII3N55T7JHBEP.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/MachO-2ZKY81JNEX5EEJ56VX3XDNM8V.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "MachO"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Metal-1TQUADFQLX8NRA7IR3FPANW3D.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Metal-EUBA8063Q9VT716S230NJ7WEM.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Metal"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/OSLog-PEU9SKSUYUO04T6PH0X5ZQT7.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/OSLog-D3ZGA5BRPM22AD2N6Q9QSQG5F.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "OSLog"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/ObjectiveC.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ObjectiveC-D3G1CK6A45FVMI1RSIPYZONEO.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ObjectiveC-4OB9PMUGSNWYF6EOVLBLOOUFK.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ObjectiveC"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/OpenGLES.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/OpenGLES-8VEUQGL8EJ7VNJCD00X68DRDF.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/OpenGLES-5BPY9V56PHOZYCQNVC6QI4LHJ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "OpenGLES"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/QuartzCore-4NJ97LVXQ9GZTBWZ2OMZU1QM3.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/QuartzCore-BWCM8FKEFAX5AJCQQAQDP4F2B.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "QuartzCore"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Security-ADD7LARAH5XJFC14DX46X3NV9.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Security-6YTGT9AUS79WDLTUD4WPYT3W9.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Security"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/Spatial\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Spatial-BJ81JFIIQDH81RRPV99827TXZ.pcm",
-    "isBridgingHeaderDependency" : false,
-    "isFramework" : false,
-    "moduleName" : "Spatial"
-  },
-  {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/SwiftShims-5BFYN3S9XS7KN74ZO9C1E5C6Y.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/SwiftShims-2LGWSMQHBAC6TQQY8QTEBDIDN.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "SwiftShims"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/SwiftUICore-3GH5FOSJD4AM8KNAFGAOIUO79.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/SwiftUICore-1QICRXO1AHCN631H2KVC6WYBU.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "SwiftUICore"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Symbols-CXLWNO23L137FNDA6XRU9KOF9.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/Symbols-5O25KQ6NFL46IVIU05KVPWFB5.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Symbols"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/UIKit.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UIKit-B1ASAGU7R1X8QTFRZXDJGZ7KD.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UIKit-9DEINLLX0ARZATDSD15N15VUM.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UIKit"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/SubFrameworks\/UIUtilities.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UIUtilities-CWUQLC19DHX1PT24B2LXL0KME.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UIUtilities-1DM9AFMGVCLIVNT6M27NMMC1S.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UIUtilities"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UniformTypeIdentifiers-875E0SQYJZA9QO5YTYULGQSHQ.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UniformTypeIdentifiers-EX5F2KETKA8ZJIAWZ20YY1WH2.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UniformTypeIdentifiers"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/System\/Library\/Frameworks\/UserNotifications.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UserNotifications-B6YB9YWJE0SEB9WR3PW2U4ZR0.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/UserNotifications-7YAMF8Q9LEMZNJOW4B051KQ0A.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UserNotifications"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/Library\/Frameworks\/XCTest.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCTest-5OP76FUQ2AQWNN15LIVJEH4PH.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCTest-AHVIF53RMYPTD4L34FMIGOB63.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "XCTest"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/Library\/Frameworks\/XCUIAutomation.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCUIAutomation-B7Y8K3XE37AQ8342ZU5AE2YOC.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/Build\/Intermediates.noindex\/SwiftExplicitPrecompiledModules\/XCUIAutomation-794KLJA081SYFJZFWD9295O7L.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "XCUIAutomation"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/xpc.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/XPC-3GLOLHUTLTYRLL0YEVP9LITYA.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/XPC-75517XQL9OKA7V2ICML23752L.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "XPC"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinFoundation1.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_AvailabilityInternal-6UGBKTN31HECEWUKUS5IQAO86.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_AvailabilityInternal-ESYECWYRP15SZXXF4QB03736S.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_AvailabilityInternal"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_float-8U9UDT8KB6G9FE1XKU80UM4FW.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_float-8EN1UVUIZ6Y5QTIM9ILP24UIW.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_float"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_intrinsics-8JOF907GOG5U8F7OBHOO5RMS1.pcm",
-    "isBridgingHeaderDependency" : false,
-    "isFramework" : false,
-    "moduleName" : "_Builtin_intrinsics"
-  },
-  {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_inttypes-3F4HZU70R9AUWNHPN74PUDL7Y.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_inttypes-6L1JVZHGW2NADYMSZ1062DHO3.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_inttypes"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_limits-1QVHH80Z606AK1SK39A7YDQ6T.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_limits-1WN341UN6WV7CJIXVLRT51OKB.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_limits"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdarg-A9BS1UP73LOJ7RNIY98AZU8K8.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdarg-6NLW7ELSSDHTKPHWI3D0873HR.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdarg"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdatomic-33EQJ2LZODLSF7LYVZMJ32RVH.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdatomic-3OXRC3J63ZO4M165BFKDD857C.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdatomic"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdbool-5S2BZ9LJ77UX9F7YBVDJ1PSU.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdbool-9OYWU4Y75AKYTGCON4TVF561U.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdbool"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stddef-BF5LAGLSF23M12MCL6L2QXQLR.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stddef-BSR7X2H685VHE7SDA3B0I0ITK.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stddef"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdint-7MWWKSB3E3XR85TG36HKM0X1E.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_stdint-E2PKQUUVBQA1YJ35J0BWD9KF7.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdint"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_Builtin_tgmath-47O4FOAP3P5RP9Q8RSX8K1GFW.pcm",
-    "isBridgingHeaderDependency" : false,
-    "isFramework" : false,
-    "moduleName" : "_Builtin_tgmath"
-  },
-  {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinFoundation1.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation1-10OWC83YDUBSL9PMFAWQZEPCF.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation1-DAIBQ1T83IB4H3YXFK8LLUCFN.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation1"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinFoundation2.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation2-C55I7C5SWLW2KYL4V1L001LWB.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation2-ES8PRUS5Q0QJCELONDXB1CFZ7.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation2"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinFoundation3.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation3-94LCM8OOXWBXQLSWK5Y8R5SDT.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_DarwinFoundation3-E1B5AO1H4HRA6H9E2FPQNK8VD.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation3"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_SwiftConcurrencyShims-7J3TSUV7AX2BW0HU2CU2LFEYK.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/_SwiftConcurrencyShims-4LXTJA2ROELA16FNXSYWXBRDN.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_SwiftConcurrencyShims"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os-9R3CU7AO8YLSQVSHLO4BYJ5T4.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os-9BHQI0ZCURB4BWZHJIP8GVCGF.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os_object-ETWFYPO2O5E8CNAYQLQV6O1EG.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os_object-6PULZBV3D3LMSSU1F16JPTGTH.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os_object"
   },
   {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os_workgroup-89NJO7XKPX3P98F4TCKA64LLE.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/os_workgroup-D980TJH5VQM41VDURCYGZHTBE.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os_workgroup"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ptrauth-4HLLQSIOM1ZR9AREJMGYRCD1X.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ptrauth-8EV33U3EB2A85KD3WEG4N2MJA.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ptrauth"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ptrcheck-5O5VXBVHEGAN76UCEWICFT0NM.pcm",
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Toolchains\/XcodeDefault.xctoolchain\/usr\/lib\/clang\/17\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/ptrcheck-P3Y3158RL0IVJJX920XROXZE.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ptrcheck"
   },
   {
-    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/simd\/module.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/simd-4MR8F8J9QNBCG5E2AGM7QP5PP.pcm",
-    "isBridgingHeaderDependency" : false,
-    "isFramework" : false,
-    "moduleName" : "simd"
-  },
-  {
     "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/iPhoneSimulator.platform\/Developer\/SDKs\/iPhoneSimulator.sdk\/usr\/include\/DarwinFoundation2.modulemap",
-    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/01-projects\/systemwide-ai-keyboard\/.build\/DerivedData\/ModuleCache.noindex\/sys_types-43TZ6N3EVGB2KJTSTB8XMB6IW.pcm",
+    "clangModulePath" : "\/Users\/tommyr\/Desktop\/Tommy\/AI-Keyboard\/.build\/DerivedData\/ModuleCache.noindex\/sys_types-2IN1X9HB0DEPJZ9GVVLOXY93Y.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "sys_types"
