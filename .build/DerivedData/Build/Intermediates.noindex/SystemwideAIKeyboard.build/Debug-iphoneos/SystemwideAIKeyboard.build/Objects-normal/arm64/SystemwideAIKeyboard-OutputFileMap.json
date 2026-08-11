@@ -16,6 +16,16 @@
     "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ContentView.swiftdeps",
     "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
   },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/CompanionApp/MicrophoneFrameCounter.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/MicrophoneFrameCounter~partial.swiftmodule"
+  },
   "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/CompanionApp/SystemwideAIKeyboardApp.swift" : {
     "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/SystemwideAIKeyboardApp.swiftconstvalues",
     "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/SystemwideAIKeyboardApp.d",
@@ -25,5 +35,25 @@
     "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/SystemwideAIKeyboardApp.o",
     "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/SystemwideAIKeyboardApp.swiftdeps",
     "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/SystemwideAIKeyboardApp~partial.swiftmodule"
+  },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/CompanionApp/ToggleVoiceDictationIntent.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/ToggleVoiceDictationIntent~partial.swiftmodule"
+  },
+  "/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/CompanionApp/VoiceDictationController.swift" : {
+    "const-values" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.swiftconstvalues",
+    "dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.d",
+    "diagnostics" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.dia",
+    "index-unit-output-path" : "/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.o",
+    "llvm-bc" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.bc",
+    "object" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.o",
+    "swift-dependencies" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController.swiftdeps",
+    "swiftmodule" : "/Users/tommyr/Desktop/Tommy/AI-Keyboard/.build/DerivedData/Build/Intermediates.noindex/SystemwideAIKeyboard.build/Debug-iphoneos/SystemwideAIKeyboard.build/Objects-normal/arm64/VoiceDictationController~partial.swiftmodule"
   }
 }

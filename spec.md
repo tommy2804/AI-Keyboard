@@ -143,7 +143,7 @@ Draft Excerpts and Writing Suggestions are Ephemeral Content. They exist only in
 
 ### Suggestion row state
 
-- Use one top row rather than stacked spelling and AI rows.
+- Use one compact top row rather than stacked spelling and AI rows. Keep it single-line and let a long press reveal truncated suggestion text in a temporary popup.
 - In Typing state, show local Spelling Suggestions plus Improve.
 - In Local Mode, ordinary typing and Spelling Suggestions remain enabled; Improve remains visible but unavailable and explains that Full Access is required.
 - In Improving state, replace normal controls with progress and cancellation.

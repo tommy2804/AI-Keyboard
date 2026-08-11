@@ -295,6 +295,32 @@ private final class KeyboardToolboxView: UIView {
     }
 }
 
+/// Carries the full text separately from the one-line button that may truncate
+/// it, so the row can decide at gesture time whether a preview is useful.
+@MainActor
+private final class SuggestionPreviewLongPressGestureRecognizer: UILongPressGestureRecognizer {
+    let previewText: String
+    let measuredText: String
+
+    init(
+        previewText: String,
+        measuredText: String,
+        target: Any?,
+        action: Selector?
+    ) {
+        self.previewText = previewText
+        self.measuredText = measuredText
+        super.init(target: target, action: action)
+        minimumPressDuration = 0.38
+        allowableMovement = 10
+    }
+
+    @available(*, unavailable)
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+}
+
 /// The single top row.
 ///
 /// One surface for both local Spelling Suggestions and Improve, rather than
@@ -305,7 +331,7 @@ private final class KeyboardToolboxView: UIView {
 /// what may be replaced — the coordinator re-validates every tap against the
 /// document before touching it.
 @MainActor
-private final class KeyboardTopRowView: UIView {
+private final class KeyboardTopRowView: UIView, UIGestureRecognizerDelegate {
     /// A Spelling Suggestion was tapped.
     var onSpellingCandidate: ((String) -> Void)?
     /// Improve was tapped while available, which submits a Draft Excerpt.
@@ -331,6 +357,9 @@ private final class KeyboardTopRowView: UIView {
     /// emptied and refilled — so no combination of them can be visible at once.
     private let contentStack = UIStackView()
     private var fontSize: CGFloat = 16
+    /// The temporary full-text bubble shown while a truncated suggestion is
+    /// held. It lives in the keyboard root so it can expand beyond this row.
+    private weak var expandedSuggestionPopup: UIView?
     /// The state the last announcement was made for, so entering a state
     /// announces once rather than on every re-render.
     private var lastAnnouncedState: KeyboardTopRowState?
@@ -374,6 +403,7 @@ private final class KeyboardTopRowView: UIView {
         visibleResultIndex: Int,
         selectedTool: KeyboardTool
     ) {
+        dismissExpandedSuggestion(animated: false)
         for view in contentStack.arrangedSubviews {
             contentStack.removeArrangedSubview(view)
             view.removeFromSuperview()
@@ -599,6 +629,7 @@ private final class KeyboardTopRowView: UIView {
     /// The caller re-renders to restore the real state, so this holds no timer
     /// of its own and cannot leave the row stuck showing a stale message.
     func showTransientMessage(_ message: String) {
+        dismissExpandedSuggestion(animated: false)
         for view in contentStack.arrangedSubviews {
             contentStack.removeArrangedSubview(view)
             view.removeFromSuperview()
@@ -638,9 +669,10 @@ private final class KeyboardTopRowView: UIView {
         // not compete with the sentence for attention.
         // A one-result tool has no position to report, so it shows only its
         // label rather than a pointless "1/1".
-        var title = AttributedString(
-            total > 1 ? "\(label) \(position)/\(total)  " : "\(label)  "
-        )
+        let prefix = total > 1
+            ? "\(label) \(position)/\(total)  "
+            : "\(label)  "
+        var title = AttributedString(prefix)
         title.font = .systemFont(ofSize: max(10, fontSize - 5), weight: .semibold)
         title.foregroundColor = .secondaryLabel
 
@@ -666,6 +698,11 @@ private final class KeyboardTopRowView: UIView {
             UIAction { [weak self] _ in self?.onWritingSuggestion?() },
             for: .touchUpInside
         )
+        addLongPressPreview(
+            to: button,
+            previewText: text,
+            measuredText: prefix + text
+        )
         return button
     }
 
@@ -683,7 +720,179 @@ private final class KeyboardTopRowView: UIView {
             UIAction { [weak self] _ in self?.onSpellingCandidate?(candidate) },
             for: .touchUpInside
         )
+        addLongPressPreview(
+            to: button,
+            previewText: candidate,
+            measuredText: candidate
+        )
         return button
+    }
+
+    private func addLongPressPreview(
+        to button: UIButton,
+        previewText: String,
+        measuredText: String
+    ) {
+        let recognizer = SuggestionPreviewLongPressGestureRecognizer(
+            previewText: previewText,
+            measuredText: measuredText,
+            target: self,
+            action: #selector(handleSuggestionPreview(_:))
+        )
+        recognizer.delegate = self
+        button.addGestureRecognizer(recognizer)
+    }
+
+    override func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        guard let recognizer = gestureRecognizer
+                as? SuggestionPreviewLongPressGestureRecognizer,
+              let button = recognizer.view as? UIButton else {
+            return true
+        }
+
+        button.layoutIfNeeded()
+        guard let titleLabel = button.titleLabel,
+              titleLabel.bounds.width > 0 else {
+            return true
+        }
+
+        let measuredWidth: CGFloat
+        if let attributedText = titleLabel.attributedText {
+            measuredWidth = attributedText.boundingRect(
+                with: CGSize(width: 10_000, height: max(1, titleLabel.bounds.height)),
+                options: [.usesLineFragmentOrigin, .usesFontLeading],
+                context: nil
+            ).width
+        } else {
+            measuredWidth = (recognizer.measuredText as NSString).size(
+                withAttributes: [
+                    .font: titleLabel.font
+                        ?? UIFont.systemFont(ofSize: fontSize)
+                ]
+            ).width
+        }
+
+        return measuredWidth > titleLabel.bounds.width + 1
+    }
+
+    @objc private func handleSuggestionPreview(
+        _ gestureRecognizer: UILongPressGestureRecognizer
+    ) {
+        guard let recognizer = gestureRecognizer
+                as? SuggestionPreviewLongPressGestureRecognizer,
+              let button = recognizer.view as? UIButton else {
+            return
+        }
+
+        switch recognizer.state {
+        case .began:
+            showExpandedSuggestion(recognizer.previewText, anchoredTo: button)
+        case .ended, .cancelled, .failed:
+            dismissExpandedSuggestion(animated: true)
+        case .possible, .changed:
+            break
+        @unknown default:
+            dismissExpandedSuggestion(animated: false)
+        }
+    }
+
+    private func showExpandedSuggestion(_ text: String, anchoredTo button: UIButton) {
+        guard let container = superview else { return }
+        dismissExpandedSuggestion(animated: false)
+        container.layoutIfNeeded()
+
+        let anchorFrame = button.convert(button.bounds, to: container)
+        let horizontalMargin: CGFloat = 8
+        let availableWidth = container.bounds.width - (horizontalMargin * 2)
+        guard availableWidth > 0 else { return }
+
+        let label = UILabel()
+        label.text = text
+        label.font = .systemFont(ofSize: max(15, fontSize - 1), weight: .regular)
+        label.textColor = NativeKeyboardPalette.foreground
+        label.numberOfLines = 0
+        label.lineBreakMode = .byTruncatingTail
+
+        let singleLineWidth = (text as NSString).size(
+            withAttributes: [.font: label.font as Any]
+        ).width
+        let popupWidth = min(
+            availableWidth,
+            max(180, min(340, ceil(singleLineWidth) + 24))
+        )
+        let textSize = label.sizeThatFits(
+            CGSize(width: popupWidth - 24, height: .greatestFiniteMagnitude)
+        )
+        let maximumHeight = min(
+            144,
+            max(52, container.bounds.height - anchorFrame.maxY - 12)
+        )
+        let popupHeight = min(maximumHeight, max(48, ceil(textSize.height) + 20))
+        let popupX = min(
+            max(horizontalMargin, anchorFrame.midX - (popupWidth / 2)),
+            container.bounds.width - horizontalMargin - popupWidth
+        )
+        let popupY = min(
+            anchorFrame.maxY + 5,
+            container.bounds.height - popupHeight - 6
+        )
+
+        let popup = UIView(
+            frame: CGRect(
+                x: popupX,
+                y: max(4, popupY),
+                width: popupWidth,
+                height: popupHeight
+            )
+        )
+        popup.backgroundColor = NativeKeyboardPalette.calloutKey
+        popup.layer.cornerRadius = 12
+        popup.layer.cornerCurve = .continuous
+        popup.layer.shadowColor = UIColor.black.cgColor
+        popup.layer.shadowOpacity = 0.22
+        popup.layer.shadowRadius = 7
+        popup.layer.shadowOffset = CGSize(width: 0, height: 2)
+        popup.isUserInteractionEnabled = false
+        popup.accessibilityElementsHidden = true
+
+        label.frame = popup.bounds.insetBy(dx: 12, dy: 10)
+        popup.addSubview(label)
+        container.addSubview(popup)
+        container.bringSubviewToFront(popup)
+        expandedSuggestionPopup = popup
+
+        popup.alpha = 0
+        popup.transform = CGAffineTransform(scaleX: 0.96, y: 0.96)
+        UIView.animate(
+            withDuration: 0.12,
+            delay: 0,
+            options: [.curveEaseOut, .beginFromCurrentState]
+        ) {
+            popup.alpha = 1
+            popup.transform = .identity
+        }
+    }
+
+    private func dismissExpandedSuggestion(animated: Bool) {
+        guard let popup = expandedSuggestionPopup else { return }
+        expandedSuggestionPopup = nil
+        popup.layer.removeAllAnimations()
+
+        guard animated, !UIAccessibility.isReduceMotionEnabled else {
+            popup.removeFromSuperview()
+            return
+        }
+
+        UIView.animate(
+            withDuration: 0.1,
+            delay: 0,
+            options: [.curveEaseIn, .beginFromCurrentState]
+        ) {
+            popup.alpha = 0
+            popup.transform = CGAffineTransform(scaleX: 0.98, y: 0.98)
+        } completion: { _ in
+            popup.removeFromSuperview()
+        }
     }
 
     private func makeActionButton(title: String, color: UIColor) -> UIButton {
@@ -1259,19 +1468,19 @@ final class KeyboardViewController: UIInputViewController {
     /// Height of the single top row.
     ///
     /// Measured, not picked. The row's tallest content is one line of 15pt
-    /// text with a 12pt label beside it, which lays out at 18pt. 34pt leaves
-    /// 8pt of padding above and below — enough to read as deliberate rather
-    /// than cramped — and gives the keyboard back 10pt against the 44pt this
+    /// text with a 12pt label beside it, which lays out at 18pt. 30pt leaves
+    /// 6pt of padding above and below — enough to read as deliberate rather
+    /// than cramped — and gives the keyboard back 14pt against the 44pt this
     /// row used to take, when it stacked the label above the sentence and
     /// needed 36pt of type.
     ///
-    /// Deliberately not smaller. Below 34pt the padding drops under 8pt and
+    /// Deliberately not smaller. Below 30pt the padding gets too close to the
     /// each further step buys only about 1% of the keyboard's stack, which is
     /// a poor trade for a control that rewrites the user's text when tapped.
-    private static let topRowHeight: CGFloat = 34
+    private static let topRowHeight: CGFloat = 30
     /// The same row in landscape, where vertical room is scarcest and the type
-    /// is smaller: 15.7pt of content inside 30pt, so padding stays near 7pt.
-    private static let compactTopRowHeight: CGFloat = 30
+    /// is smaller: 15.7pt of content inside 27pt, so padding stays near 5pt.
+    private static let compactTopRowHeight: CGFloat = 27
 
     private var topRowHeightConstraint: NSLayoutConstraint!
 
@@ -1383,6 +1592,7 @@ final class KeyboardViewController: UIInputViewController {
         // it only in `viewDidLoad` would leave haptics permanently dead for a
         // user who enabled the setting after first showing the keyboard.
         refreshFeedbackAuthorization()
+        VoiceDictationSharedStore.recordKeyboardAppearance(hasFullAccess: hasFullAccess)
     }
 
     override func viewDidLayoutSubviews() {
