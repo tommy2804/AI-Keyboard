@@ -66,9 +66,9 @@ public struct KeyboardVisualMetrics: Equatable {
         self.horizontalInset = horizontalInset
         self.horizontalSpacing = horizontalSpacing
         self.verticalSpacing = isCompact ? 5 : 8
-        self.topInset = isCompact ? 4 : 8
+        self.topInset = isCompact ? 2 : 4
         self.bottomInset = isCompact ? 3 : 5
-        self.cornerRadius = isCompact ? 4 : 5
+        self.cornerRadius = isCompact ? 7 : 8
         // Tuned on device rather than to the system's nominal 25pt: the keys
         // here are drawn slightly narrower than the system's, so matching its
         // point size read small against them.
@@ -83,12 +83,12 @@ public struct KeyboardVisualMetrics: Equatable {
         // Landscape has little vertical room, so the callout shrinks rather
         // than overflowing the keyboard's own bounds.
         self.calloutHorizontalOverhang = isCompact ? 8 : 13
-        self.calloutBubbleHeight = isCompact ? 34 : 44
+        self.calloutBubbleHeight = isCompact ? 32 : 38
         // A longer neck lifts the bubble further clear of the fingertip while
         // keeping the callout joined to its key.
-        self.calloutNeckHeight = isCompact ? 18 : 28
-        self.calloutKeyOverlap = isCompact ? 3 : 5
-        self.calloutFontSize = isCompact ? 26 : 34
+        self.calloutNeckHeight = isCompact ? 15 : 18
+        self.calloutKeyOverlap = isCompact ? 3 : 4
+        self.calloutFontSize = isCompact ? 26 : 32
         self.calloutCornerRadius = isCompact ? 8 : 10
     }
 }

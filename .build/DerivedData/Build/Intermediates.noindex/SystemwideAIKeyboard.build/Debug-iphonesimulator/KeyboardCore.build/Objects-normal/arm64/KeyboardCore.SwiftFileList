@@ -2,3 +2,12 @@
 /Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/KeyboardSpelling.swift
 /Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/KeyboardImprovement.swift
 /Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/KeyboardOpenRouterClient.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/KeyboardTool.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoicePrototypeConfiguration.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoiceDictationSession.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoiceDictationSharedStore.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoiceDictationSessionCoordinator.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoiceDictationAttributes.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoiceDictationRuntime.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/VoicePrototypeReadiness.swift
+/Users/tommyr/Desktop/Tommy/AI-Keyboard/SystemwideAIKeyboard/KeyboardCore/IntentDiagnostics.swift

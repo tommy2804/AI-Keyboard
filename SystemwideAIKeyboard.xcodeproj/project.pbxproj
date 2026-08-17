@@ -22,13 +22,35 @@
 		50000000000000000000000D /* KeyboardImprovementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000020 /* KeyboardImprovementTests.swift */; };
 		50000000000000000000000E /* ImprovementEndToEndTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000021 /* ImprovementEndToEndTests.swift */; };
 		50000000000000000000000F /* KeyboardReplacementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000022 /* KeyboardReplacementTests.swift */; };
-		500000000000000000000062 /* KeyboardTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000062 /* KeyboardTool.swift */; };
 		500000000000000000000050 /* KeyboardOpenRouterClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000050 /* KeyboardOpenRouterClient.swift */; };
 		500000000000000000000051 /* LocalSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000051 /* LocalSecrets.swift */; };
+		500000000000000000000060 /* KeyboardOpenRouterClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */; };
 		500000000000000000000061 /* KeyboardToolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000061 /* KeyboardToolTests.swift */; };
+		500000000000000000000062 /* KeyboardTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000062 /* KeyboardTool.swift */; };
 		500000000000000000000063 /* KeyboardToolResultsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000063 /* KeyboardToolResultsTests.swift */; };
 		500000000000000000000064 /* KeyboardToolboxTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000064 /* KeyboardToolboxTests.swift */; };
-		500000000000000000000060 /* KeyboardOpenRouterClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */; };
+		500000000000000000000070 /* VoicePrototypeConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000070 /* VoicePrototypeConfiguration.swift */; };
+		500000000000000000000071 /* VoiceDictationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000071 /* VoiceDictationSession.swift */; };
+		500000000000000000000072 /* VoiceDictationSharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000072 /* VoiceDictationSharedStore.swift */; };
+		500000000000000000000073 /* VoiceDictationSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000073 /* VoiceDictationSessionCoordinator.swift */; };
+		500000000000000000000074 /* VoiceDictationAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000074 /* VoiceDictationAttributes.swift */; };
+		500000000000000000000075 /* VoiceDictationRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000075 /* VoiceDictationRuntime.swift */; };
+		500000000000000000000076 /* VoicePrototypeReadiness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000076 /* VoicePrototypeReadiness.swift */; };
+		500000000000000000000077 /* ToggleVoiceDictationIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000077 /* ToggleVoiceDictationIntent.swift */; };
+		500000000000000000000078 /* MicrophoneFrameCounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000078 /* MicrophoneFrameCounter.swift */; };
+		500000000000000000000079 /* VoiceDictationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000079 /* VoiceDictationController.swift */; };
+		50000000000000000000007D /* KeyboardCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 300000000000000000000007 /* KeyboardCore.framework */; };
+		50000000000000000000007E /* DictationControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 30000000000000000000007D /* DictationControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		50000000000000000000007F /* KeyboardCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 300000000000000000000007 /* KeyboardCore.framework */; };
+		500000000000000000000081 /* DictationControlWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000081 /* DictationControlWidget.swift */; };
+		500000000000000000000082 /* VoiceDictationLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000082 /* VoiceDictationLiveActivity.swift */; };
+		500000000000000000000083 /* DictationControlsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000083 /* DictationControlsBundle.swift */; };
+		500000000000000000000084 /* IntentDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000084 /* IntentDiagnostics.swift */; };
+		500000000000000000000085 /* ToggleVoiceDictationIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000077 /* ToggleVoiceDictationIntent.swift */; };
+		500000000000000000000086 /* ToggleVoiceDictationIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000077 /* ToggleVoiceDictationIntent.swift */; };
+		500000000000000000000087 /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 300000000000000000000087 /* AppIntents.framework */; };
+		500000000000000000000088 /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 300000000000000000000087 /* AppIntents.framework */; };
+		500000000000000000000089 /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 300000000000000000000087 /* AppIntents.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,6 +67,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 300000000000000000000011;
 			remoteInfo = KeyboardCore;
+		};
+		510000000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 300000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 300000000000000000000014;
+			remoteInfo = DictationControls;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -67,6 +96,7 @@
 			dstSubfolderSpec = 13;
 			files = (
 				500000000000000000000009 /* KeyboardExtension.appex in Embed Foundation Extensions */,
+				50000000000000000000007E /* DictationControls.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -92,13 +122,32 @@
 		300000000000000000000020 /* KeyboardImprovementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardImprovementTests.swift; sourceTree = "<group>"; };
 		300000000000000000000021 /* ImprovementEndToEndTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImprovementEndToEndTests.swift; sourceTree = "<group>"; };
 		300000000000000000000022 /* KeyboardReplacementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardReplacementTests.swift; sourceTree = "<group>"; };
-		300000000000000000000062 /* KeyboardTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardTool.swift; sourceTree = "<group>"; };
 		300000000000000000000050 /* KeyboardOpenRouterClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardOpenRouterClient.swift; sourceTree = "<group>"; };
 		300000000000000000000051 /* LocalSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSecrets.swift; sourceTree = "<group>"; };
+		300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardOpenRouterClientTests.swift; sourceTree = "<group>"; };
 		300000000000000000000061 /* KeyboardToolTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolTests.swift; sourceTree = "<group>"; };
+		300000000000000000000062 /* KeyboardTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardTool.swift; sourceTree = "<group>"; };
 		300000000000000000000063 /* KeyboardToolResultsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolResultsTests.swift; sourceTree = "<group>"; };
 		300000000000000000000064 /* KeyboardToolboxTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardToolboxTests.swift; sourceTree = "<group>"; };
-		300000000000000000000060 /* KeyboardOpenRouterClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardOpenRouterClientTests.swift; sourceTree = "<group>"; };
+		300000000000000000000070 /* VoicePrototypeConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePrototypeConfiguration.swift; sourceTree = "<group>"; };
+		300000000000000000000071 /* VoiceDictationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationSession.swift; sourceTree = "<group>"; };
+		300000000000000000000072 /* VoiceDictationSharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationSharedStore.swift; sourceTree = "<group>"; };
+		300000000000000000000073 /* VoiceDictationSessionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationSessionCoordinator.swift; sourceTree = "<group>"; };
+		300000000000000000000074 /* VoiceDictationAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationAttributes.swift; sourceTree = "<group>"; };
+		300000000000000000000075 /* VoiceDictationRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationRuntime.swift; sourceTree = "<group>"; };
+		300000000000000000000076 /* VoicePrototypeReadiness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePrototypeReadiness.swift; sourceTree = "<group>"; };
+		300000000000000000000077 /* ToggleVoiceDictationIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleVoiceDictationIntent.swift; sourceTree = "<group>"; };
+		300000000000000000000078 /* MicrophoneFrameCounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneFrameCounter.swift; sourceTree = "<group>"; };
+		300000000000000000000079 /* VoiceDictationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationController.swift; sourceTree = "<group>"; };
+		30000000000000000000007D /* DictationControls.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DictationControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		30000000000000000000007E /* DictationControls-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "DictationControls-Info.plist"; sourceTree = "<group>"; };
+		30000000000000000000007F /* DictationControls.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DictationControls.entitlements; sourceTree = "<group>"; };
+		300000000000000000000080 /* SystemwideAIKeyboard-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "SystemwideAIKeyboard-Info.plist"; sourceTree = "<group>"; };
+		300000000000000000000081 /* DictationControlWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationControlWidget.swift; sourceTree = "<group>"; };
+		300000000000000000000082 /* VoiceDictationLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceDictationLiveActivity.swift; sourceTree = "<group>"; };
+		300000000000000000000083 /* DictationControlsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictationControlsBundle.swift; sourceTree = "<group>"; };
+		300000000000000000000084 /* IntentDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentDiagnostics.swift; sourceTree = "<group>"; };
+		300000000000000000000087 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +155,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				50000000000000000000007F /* KeyboardCore.framework in Frameworks */,
+				500000000000000000000087 /* AppIntents.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,6 +183,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		530000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50000000000000000000007D /* KeyboardCore.framework in Frameworks */,
+				500000000000000000000088 /* AppIntents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -141,6 +201,7 @@
 				540000000000000000000002 /* SystemwideAIKeyboard/CompanionApp */,
 				540000000000000000000003 /* SystemwideAIKeyboard/KeyboardCore */,
 				540000000000000000000004 /* SystemwideAIKeyboard/KeyboardExtension */,
+				540000000000000000000008 /* SystemwideAIKeyboard/DictationControls */,
 				540000000000000000000005 /* SystemwideAIKeyboard/KeyboardCoreTests */,
 				540000000000000000000006 /* SystemwideAIKeyboard/Supporting */,
 				540000000000000000000007 /* Products */,
@@ -152,6 +213,9 @@
 			children = (
 				300000000000000000000001 /* SystemwideAIKeyboardApp.swift */,
 				300000000000000000000002 /* ContentView.swift */,
+				300000000000000000000078 /* MicrophoneFrameCounter.swift */,
+				300000000000000000000079 /* VoiceDictationController.swift */,
+				300000000000000000000077 /* ToggleVoiceDictationIntent.swift */,
 			);
 			path = SystemwideAIKeyboard/CompanionApp;
 			sourceTree = "<group>";
@@ -164,6 +228,14 @@
 				30000000000000000000000F /* KeyboardImprovement.swift */,
 				300000000000000000000050 /* KeyboardOpenRouterClient.swift */,
 				300000000000000000000062 /* KeyboardTool.swift */,
+				300000000000000000000070 /* VoicePrototypeConfiguration.swift */,
+				300000000000000000000071 /* VoiceDictationSession.swift */,
+				300000000000000000000072 /* VoiceDictationSharedStore.swift */,
+				300000000000000000000073 /* VoiceDictationSessionCoordinator.swift */,
+				300000000000000000000074 /* VoiceDictationAttributes.swift */,
+				300000000000000000000075 /* VoiceDictationRuntime.swift */,
+				300000000000000000000076 /* VoicePrototypeReadiness.swift */,
+				300000000000000000000084 /* IntentDiagnostics.swift */,
 			);
 			path = SystemwideAIKeyboard/KeyboardCore;
 			sourceTree = "<group>";
@@ -197,8 +269,11 @@
 			isa = PBXGroup;
 			children = (
 				300000000000000000000006 /* KeyboardExtension-Info.plist */,
+				300000000000000000000080 /* SystemwideAIKeyboard-Info.plist */,
 				300000000000000000000009 /* SystemwideAIKeyboard.entitlements */,
 				30000000000000000000000A /* KeyboardExtension.entitlements */,
+				30000000000000000000007E /* DictationControls-Info.plist */,
+				30000000000000000000007F /* DictationControls.entitlements */,
 			);
 			path = SystemwideAIKeyboard/Supporting;
 			sourceTree = "<group>";
@@ -208,10 +283,21 @@
 			children = (
 				30000000000000000000000B /* SystemwideAIKeyboard.app */,
 				300000000000000000000008 /* KeyboardExtension.appex */,
+				30000000000000000000007D /* DictationControls.appex */,
 				300000000000000000000007 /* KeyboardCore.framework */,
 				30000000000000000000000C /* KeyboardCoreTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		540000000000000000000008 /* SystemwideAIKeyboard/DictationControls */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000081 /* DictationControlWidget.swift */,
+				300000000000000000000082 /* VoiceDictationLiveActivity.swift */,
+				300000000000000000000083 /* DictationControlsBundle.swift */,
+			);
+			path = SystemwideAIKeyboard/DictationControls;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -231,6 +317,8 @@
 			);
 			dependencies = (
 				570000000000000000000001 /* PBXTargetDependency */,
+				570000000000000000000005 /* PBXTargetDependency */,
+				570000000000000000000006 /* PBXTargetDependency */,
 			);
 			name = SystemwideAIKeyboard;
 			productName = SystemwideAIKeyboard;
@@ -287,6 +375,24 @@
 			productReference = 30000000000000000000000C /* KeyboardCoreTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		300000000000000000000014 /* DictationControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 550000000000000000000006 /* Build configuration list for PBXNativeTarget "DictationControls" */;
+			buildPhases = (
+				560000000000000000000006 /* Sources */,
+				530000000000000000000005 /* Frameworks */,
+				560000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				570000000000000000000004 /* PBXTargetDependency */,
+			);
+			name = DictationControls;
+			productName = DictationControls;
+			productReference = 30000000000000000000007D /* DictationControls.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -295,7 +401,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					300000000000000000000013 = {
 						CreatedOnToolsVersion = 26.0;
@@ -319,6 +425,7 @@
 				300000000000000000000010 /* SystemwideAIKeyboard */,
 				300000000000000000000011 /* KeyboardCore */,
 				300000000000000000000012 /* KeyboardExtension */,
+				300000000000000000000014 /* DictationControls */,
 				300000000000000000000013 /* KeyboardCoreTests */,
 			);
 		};
@@ -326,6 +433,13 @@
 
 /* Begin PBXResourcesBuildPhase section */
 		560000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		560000000000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -341,6 +455,9 @@
 			files = (
 				500000000000000000000002 /* SystemwideAIKeyboardApp.swift in Sources */,
 				500000000000000000000003 /* ContentView.swift in Sources */,
+				500000000000000000000078 /* MicrophoneFrameCounter.swift in Sources */,
+				500000000000000000000079 /* VoiceDictationController.swift in Sources */,
+				500000000000000000000085 /* ToggleVoiceDictationIntent.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -353,6 +470,14 @@
 				50000000000000000000000C /* KeyboardImprovement.swift in Sources */,
 				500000000000000000000050 /* KeyboardOpenRouterClient.swift in Sources */,
 				500000000000000000000062 /* KeyboardTool.swift in Sources */,
+				500000000000000000000070 /* VoicePrototypeConfiguration.swift in Sources */,
+				500000000000000000000071 /* VoiceDictationSession.swift in Sources */,
+				500000000000000000000072 /* VoiceDictationSharedStore.swift in Sources */,
+				500000000000000000000073 /* VoiceDictationSessionCoordinator.swift in Sources */,
+				500000000000000000000074 /* VoiceDictationAttributes.swift in Sources */,
+				500000000000000000000075 /* VoiceDictationRuntime.swift in Sources */,
+				500000000000000000000076 /* VoicePrototypeReadiness.swift in Sources */,
+				500000000000000000000084 /* IntentDiagnostics.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -381,6 +506,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		560000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				500000000000000000000081 /* DictationControlWidget.swift in Sources */,
+				500000000000000000000082 /* VoiceDictationLiveActivity.swift in Sources */,
+				500000000000000000000083 /* DictationControlsBundle.swift in Sources */,
+				500000000000000000000086 /* ToggleVoiceDictationIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -399,6 +535,21 @@
 			target = 300000000000000000000011 /* KeyboardCore */;
 			targetProxy = 510000000000000000000002 /* PBXContainerItemProxy */;
 		};
+		570000000000000000000004 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 300000000000000000000011 /* KeyboardCore */;
+			targetProxy = 510000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		570000000000000000000005 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 300000000000000000000014 /* DictationControls */;
+			targetProxy = 510000000000000000000003 /* PBXContainerItemProxy */;
+		};
+		570000000000000000000006 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 300000000000000000000011 /* KeyboardCore */;
+			targetProxy = 510000000000000000000002 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
@@ -408,11 +559,40 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
@@ -427,14 +607,42 @@
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
@@ -447,11 +655,16 @@
 				CODE_SIGN_ENTITLEMENTS = SystemwideAIKeyboard/Supporting/SystemwideAIKeyboard.entitlements;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 49LQDS77RM;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "SystemwideAIKeyboard/Supporting/SystemwideAIKeyboard-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Systemwide AI Keyboard";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 			};
@@ -463,11 +676,16 @@
 				CODE_SIGN_ENTITLEMENTS = SystemwideAIKeyboard/Supporting/SystemwideAIKeyboard.entitlements;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 49LQDS77RM;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "SystemwideAIKeyboard/Supporting/SystemwideAIKeyboard-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Systemwide AI Keyboard";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 			};
@@ -476,16 +694,19 @@
 		580000000000000000000005 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACH_O_TYPE = mh_dylib;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.KeyboardCore;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.KeyboardCore;
 				PRODUCT_NAME = KeyboardCore;
 				SKIP_INSTALL = YES;
 			};
@@ -494,15 +715,18 @@
 		580000000000000000000006 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
 				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACH_O_TYPE = mh_dylib;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.KeyboardCore;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.KeyboardCore;
 				PRODUCT_NAME = KeyboardCore;
 				SKIP_INSTALL = YES;
 			};
@@ -523,7 +747,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.keyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.keyboard;
 				PRODUCT_NAME = KeyboardExtension;
 				SKIP_INSTALL = YES;
 			};
@@ -544,7 +768,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.keyboard;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.keyboard;
 				PRODUCT_NAME = KeyboardExtension;
 				SKIP_INSTALL = YES;
 			};
@@ -563,7 +787,7 @@
 					"@loader_path/../Frameworks",
 					"@loader_path/../../../",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.KeyboardCoreTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.KeyboardCoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				TEST_HOST = "";
@@ -582,9 +806,55 @@
 					"@loader_path/Frameworks",
 					"@loader_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.systemwideaikeyboard.KeyboardCoreTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.KeyboardCoreTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_HOST = "";
+			};
+			name = Release;
+		};
+		58000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = SystemwideAIKeyboard/Supporting/DictationControls.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 49LQDS77RM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "SystemwideAIKeyboard/Supporting/DictationControls-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DICTATION_EXTENSION $(inherited)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.DictationControls;
+				PRODUCT_NAME = DictationControls;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		58000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = SystemwideAIKeyboard/Supporting/DictationControls.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 49LQDS77RM;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "SystemwideAIKeyboard/Supporting/DictationControls-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DICTATION_EXTENSION $(inherited)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.systemwide.aikeyboard.DictationControls;
+				PRODUCT_NAME = DictationControls;
+				SKIP_INSTALL = YES;
 			};
 			name = Release;
 		};
@@ -632,6 +902,15 @@
 			buildConfigurations = (
 				580000000000000000000001 /* Debug */,
 				580000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		550000000000000000000006 /* Build configuration list for PBXNativeTarget "DictationControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58000000000000000000000B /* Debug */,
+				58000000000000000000000C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
